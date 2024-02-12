@@ -1,0 +1,133 @@
+# Discharge
+
+ID: ["thorigins:lightning_fox/thdischarge"]\
+**Key**: Primary Skill Key (Default G) + Sneaking (Default Shift)\
+**Cooldown**: 10s
+**Activation**: Double Tap [Sneaking Key] and Hold it at the second time. Press [Primary Skill Key] to release.
+
+---
+
+## Core Effects
+When activated, charge up a 5s timer. When Timer:
+1. Before 1.67s, nothing happens
+2. At 1.67s, enter [Charge Level 1]
+3. At 3.33s, enter [Charge Level 2]
+4. At 5s(Full), enter [Charge Level 3]
+
+### Whenever you moved, reset [Charge Level]
+
+When at [Charge Level 1]:
+1. All entities within 10 blocks glow red
+2. Every 5 ticks, deal 2 damage (Type: Foxie_zap) to all non-item entities within 2 blocks
+3. Every 5 ticks, apply slowness 2 for 2s to all non-item entities within 10 blocks
+3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 5 damage (Type: Foxie_zap) to attacker
+4. When you are hit by projectile, reset [Charge Level] and trigger cooldown
+5. Press [Primary Skill Key] to:
+>* Summon Lightning_bolt in 10 blocks radius
+>* Consume **10** FoodPoints
+>* Reset [Charge Level] and trigger cooldown
+>* Give yourself effects "blindness" and "slowness" for 1s
+>* Remove all lightning in 20 blocks radius
+>* Remove fire in 15 blocks radius
+>* Deal **10** damage (Type: Foxie_zap) to all non-item entities within 10 blocks
+
+When at [Charge Level 2]:
+1. All entities within 20 blocks glow red
+2. Every 5 ticks, deal 4 damage (Type: Foxie_zap) to all non-item entities within 2 blocks 
+3. Every 5 ticks, apply slowness 2 for 2s to all non-item entities within 20 blocks
+3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 10 damage (Type: Foxie_zap) to attacker
+4. When you are hit by projectile, reset [Charge Level] and trigger cooldown
+5. Press [Primary Skill Key] to:
+>* Summon Lightning_bolt in 20 blocks radius
+>* Consume **20** FoodPoints
+>* Reset [Charge Level] and trigger cooldown
+>* Give yourself effects "blindness" and "slowness" for 1s
+>* Remove all lightning in 30 blocks radius
+>* Remove fire in 25 blocks radius
+>* Deal **20** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
+
+When at [Charge Level 3]:
+1. All entities within 20 blocks glow red
+2. Every 5 ticks, deal 4 damage (Type: Foxie_zap) to all non-item entities within 2 blocks 
+3. Every 5 ticks, apply slowness 2 for 2s to all non-item entities within 20 blocks
+3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 15 damage (Type: Foxie_zap) to attacker
+4. When you are hit by projectile, reset [Charge Level] and trigger cooldown
+5. Press [Primary Skill Key] to:
+>* Summon Lightning_bolt in 20 blocks radius
+>* Consume **40** FoodPoints
+>* Reset [Charge Level] and trigger cooldown
+>* Give yourself effects "blindness" and "slowness" for 1s
+>* Remove all lightning in 20 blocks radius
+>* Remove fire in 25 blocks radius
+>* Deal **50** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
+
+---
+
+## Aesthetic Effects
+### During any [Charge Level]:
+Spawn electric_spark Particles, amount and frequency is proportional to [Charge Level], Spread is equal to the damage range of respective [Charge level]
+
+### When charge is disrupted by melee:
+1. Play item.totem.use sound
+2. Spawn electric_spark Particles, count is proportional to [Charge Level]
+
+### When at [Charge Level 3]:
+You Start Shaking, and Glowing
+
+---
+
+# Become Lightning
+
+ID: ["thorigins:lightning_fox/thbecome_lightning"]\
+**Key**: Secondary Skill Key (Default not bounded)
+**Cooldown**: 1s
+
+---
+
+## Core Effects
+When activated (Toggled):
+1. Every tick drains 0.1 foodpoint
+2. Base Exhausion * 20
+3. Incoming Damage received increases by 50%
+4. When touching water, receive damage. Can be delayed by wearing water protection armors
+5. Being able to swim and climb in air
+6. Swim Speed increases by 1000%
+7. Able to see all mobs within 50 blocks
+8. Neglect dolphin grace effect
+9. When in swimming state:
+>1. Put out fire in 3 blocks radius every tick
+>2. Check for mobs within 3 blocks radius, if there is:
+>>* Summon Lightning_bolt on them
+>>* Deal 8 damage (Type: Lightning_bolt) to them
+>>* There is a 1s cooldown for this effect to be triggered again
+
+### You can't activate if you are wearing armor heavier than iron armor
+### You have to have at least 3 bars of hunger to use this skill
+
+---
+
+## Aesthetic Effects
+### When activated (Toggled)
+1. Play entity.lightning_bolt.thunder sound
+2. Play entity.lightning_bolt.impact sound
+3. You become translucent
+4. Spawn electric_spark particles (When at and continue after activation)
+5. Hide cape
+6. A blue screen overlay
+
+---
+
+## Trivia
+The "see all mobs within 50 blocks" is the almost exactly the same with the basic Hunt skill from default fox
+
+---
+
+# Electric Beam
+
+---
+
+# Railgun
+
+---
+
+# Foxify
