@@ -1,0 +1,91 @@
+# The Evolved Fox Origins Power Wiki
+This Wiki explains all the powers and skills these origins have, in detail.
+
+---
+
+## Index
+### Lightning Fox
+* Active Skills
+>1. [Discharge]
+>2. [Become Lightning]
+>3. [Electric Beam]
+>4. [Railgun]
+>5. [Foxify]
+* Passive Skills
+>1. [Lightning Combat]
+>2. [Agility++]
+>3. [Enhanced Bioelectricity]
+>4. [Foxiality]
+>5. [Fluffy]
+>6. [Smol]
+>7. [Unique Taste]
+>8. [Timidity]
+>9. [Weak++]
+* Hidden Skills
+>1. [Fox Sound Pack]
+>2. [ThTrackers]
+>3. [ThTransform]
+
+###  Fire Fox
+* Active Skills
+>1. [Firearms]
+>2. [Rocket Fox]
+>3. [Foxify]
+* Passive Skills
+>1. [Aspect of the Fire]
+>2. [Agility++]
+>3. [Internal Heat]
+>4. [Foxiality]
+>5. [Fluffy]
+>6. [Smol]
+>7. [Unique Taste]
+>8. [Timidity]
+>9. [Weak++]
+* Hidden Skills
+>1. [Fox Sound Pack]
+>2. [ThTrackers]
+>3. [ThTransform]
+
+###  Kitsune
+* Active Skills
+>1. [Power Array]
+>2. [Pounce++]
+>3. [Yūrei Form]
+>4. [Tail Pouch]
+>5. [Life Manipulation]
+>6. [Foxify]
+>7. [Hunt++]
+* Passive Skills
+>1. [Agility++]
+>2. [Foxiality++]
+>3. [Fluffy]
+>4. [Smol]
+>5. [Unique Taste]
+>6. [Timidity++]
+>7. [Weak++]
+* Hidden Skills
+>1. [Fox Sound Pack]
+>2. [ThTrackers]
+>3. [ThTransform]
+
+###  Ninetails
+* Active Skills
+>1. [Power Array]
+>2. [Pounce++]
+>3. [Wraith Form]
+>4. [Tail Pouch]
+>5. [Soul Power]
+>6. [Foxify]
+>7. [Hunt++]
+* Passive Skills
+>1. [Agility++]
+>2. [Foxiality++]
+>3. [Fluffy]
+>4. [Smol]
+>5. [Unique Taste]
+>6. [Timidity++]
+>7. [Weak++]
+* Hidden Skills
+>1. [Fox Sound Pack]
+>2. [ThTrackers]
+>3. [ThTransform]
