@@ -6,8 +6,8 @@ This Wiki explains all the powers and skills these origins have, in detail.
 ## Index
 ### Lightning Fox
 * Active Skills
->1. [Discharge]
->2. [Become Lightning]
+>1. [Discharge](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#discharge)
+>2. [Become Lightning](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#become-lightning)
 >3. [Electric Beam]
 >4. [Railgun]
 >5. [Foxify]
