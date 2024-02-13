@@ -12,15 +12,15 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >4. [Railgun](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#railgun)
 >5. [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#foxify)
 * Passive Skills
->1. [Lightning Combat]
->2. [Agility++]
->3. [Enhanced Bioelectricity]
->4. [Foxiality]
->5. [Fluffy]
->6. [Smol]
->7. [Unique Taste]
->8. [Timidity]
->9. [Weak++]
+>1. [Lightning Combat](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#lightning-combat)
+>2. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#agility)
+>3. [Enhanced Bioelectricity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#enhanced-bioelectricity)
+>4. [Foxiality](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#foxiality)
+>5. [Fluffy](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#fluffy)
+>6. [Smol](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#smol)
+>7. [Unique Taste](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#unique-taste)
+>8. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#timidity)
+>9. [Weak++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#weak)
 * Hidden Skills
 >1. [Fox Sound Pack]
 >2. [ThTrackers]
