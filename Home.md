@@ -8,9 +8,9 @@ This Wiki explains all the powers and skills these origins have, in detail.
 * Active Skills
 >1. [Discharge](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#discharge)
 >2. [Become Lightning](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#become-lightning)
->3. [Electric Beam]
->4. [Railgun]
->5. [Foxify]
+>3. [Electric Beam](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#electric-beam)
+>4. [Railgun](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#railgun)
+>5. [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#foxify)
 * Passive Skills
 >1. [Lightning Combat]
 >2. [Agility++]
