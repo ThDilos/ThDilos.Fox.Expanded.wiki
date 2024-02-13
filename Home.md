@@ -4,6 +4,13 @@ This Wiki explains all the powers and skills these origins have, in detail.
 ---
 
 ## Index
+### Skills that are SHARED by default fox and ALL fox evolutions 
+* Hidden Skills
+>1. [Fox Sound Pack]
+>2. [ThTrackers]
+>3. [ThTransform]
+>4. [ThKarma]
+
 ### Lightning Fox
 * Active Skills
 >1. [Discharge](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#discharge)
@@ -22,9 +29,7 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >8. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#timidity)
 >9. [Weak++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#weak)
 * Hidden Skills
->1. [Fox Sound Pack]
->2. [ThTrackers]
->3. [ThTransform]
+> []
 
 ###  Fire Fox
 * Active Skills
@@ -42,9 +47,7 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >8. [Timidity]
 >9. [Weak++]
 * Hidden Skills
->1. [Fox Sound Pack]
->2. [ThTrackers]
->3. [ThTransform]
+> []
 
 ###  Kitsune
 * Active Skills
@@ -64,9 +67,7 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >6. [Timidity++]
 >7. [Weak++]
 * Hidden Skills
->1. [Fox Sound Pack]
->2. [ThTrackers]
->3. [ThTransform]
+> []
 
 ###  Ninetails
 * Active Skills
@@ -86,6 +87,4 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >6. [Timidity++]
 >7. [Weak++]
 * Hidden Skills
->1. [Fox Sound Pack]
->2. [ThTrackers]
->3. [ThTransform]
+> [] 
