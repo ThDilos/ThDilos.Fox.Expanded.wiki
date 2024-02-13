@@ -79,7 +79,7 @@ You Start Shaking, and Glowing
 # Become Lightning
 
 ID: ["thorigins:lightning_fox/thbecome_lightning"]\
-**Key**: Secondary Skill Key (Default not bounded)
+**Key**: Secondary Skill Key (Default not bounded)\
 **Cooldown**: 1s
 
 ---
@@ -124,10 +124,123 @@ The "see all mobs within 50 blocks" is the almost exactly the same with the basi
 
 # Electric Beam
 
+ID: ["thorigins:lightning_fox/thelectric_beam"]\
+**Key**: Primary Skill Key (Default G)\
+**Cooldown**: 4s
+
+---
+
+## Core Effects
+Press Primary Skill Key to shoot out a laser, with distance 30 blocks:
+* If hit an entity:
+>1. Deal 3 damage (Type: foxie_zap) to the entity
+>2. Set the entity on fire for 5s
+>3. Give the entity Glow effect for 2s
+>4. After 4 ticks, for all non-item entities within 5 blocks:
+>>1. Deal 3 damage (Type: foxie_zap) to the entity
+>>2. Give the entities Glow effect for 2s
+>>3. After 4 ticks, for all non-item entities within 4 blocks:
+>>>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>>2. Give the entities Glow effect for 2s
+>>>3. After 4 ticks, for all non-item entities within 3 blocks:
+>>>>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>>>2. Give the entities Glow effect for 2s
+
+* If hit a block:
+For all non-item entities 3 blocks within the hit block:
+>1. Deal 3 damage (Type: foxie_zap) to the entity
+>2. Give the entity Glow effect for 2s
+>3. After 3 ticks, for all non-item entities within 4 blocks:
+>>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>2. Give the entities Glow effect for 2s
+>>3. After 4 ticks, for all non-item entities within 4 blocks:
+>>>1. Deal 1 damage (Type: foxie_zap) to the entity
+>>>2. Give the entities Glow effect for 2s
+>>>3. After 6 ticks, for all non-item entities within 3 blocks:
+>>>>1. Deal 1 damage (Type: foxie_zap) to the entity
+>>>>2. Give the entities Glow effect for 2s
+
+---
+
+## Aesthetic Effects
+When shooting the beam:
+1. The beam will visualize as electric_spark particles 
+2. Play entity.villager.death sound
+If hit a block:
+Spawn wax_off Particles at the block position
+If hit an entity:
+1. Play entity.experience_orb.pickup
+2. Constantly Spawn electric_spark Particles for some time
+
+---
+
+## Trivia
+1. The pass-by damages (For those triggered because of the first entity), the damage source is the passer.\ If you hit a zombie, and there is a skeleton beside the zombie. The skeleton will think it was zombie who hit them and aggro at the zombie
+2. If damage a creeper, the creeper will become charged
+3. The pass-by damage also includes the passer, so the direct-hit entity will receive damage 4 times
+
 ---
 
 # Railgun
 
+ID: ["thorigins:lightning_fox/thrailgun"]\
+**Key**: Use (Default Right Click) and Attack (Default Left Click)\
+**Cooldown**: 20s\
+**Activation**: Hold an iron_nugget, Right Click, and Left Click **EXACTLY between 2-5 ticks** after the right click\
+There will be a blue screen overlay to tell you the proper time to shoot
+
+---
+
+When initiated (Right click with iron_nugget):
+Consume the iron_nugget
+
+If Successful Triggered (Timing is right / Activate successfully):
+1. Knock yourself back a little bit
+2. Consume 40 Foodpoints
+3. Trigger the cooldown
+4. Shoot out a laser, max range = 100 blocks
+5. Along the laser: summon instant-exploding creepers every step, with Explosion Radius = 1.5
+6. If hit blocks: Spawn 15 Instant-Exploding TNTs in 2 blocks radius of the target block
+7. If hit entity:
+>1. Deal 100 Damage (Type: FlyintoWall)
+>2. Summon an instant-exploding creeper, with Explosion Radius = 2
+>3. Knock back the entity
+
+If unsuccessful trigger (Missed the timing):
+Return the iron_nugget
+
 ---
 
 # Foxify
+
+ID: ["thorigins:fox/thfoxify"]\
+**Key**: Sprinting (Default Ctrl) / SaveToolbarActivator (Default C)
+**Activation**: Crouch and press [Sprinting key] / Aim at a fox and press [SaveToolbarActivator]
+
+---
+
+## Core Effects
+### Fox Hat
+Aim at a fox within 3 blocks, press [SaveToolbarActivator](Default C) to put it on your head, and
+1. It will always look at your direction
+2. It is invulnerable against fall damage
+3. Press [SaveToolbarActivator](Default C) again to release it
+
+### The [Sleepin] Mode
+When you are not moving for 1 irl minute, or go to sleep, or press [Sprint](Default Ctrl):
+Enter the [Sleepin] Mode:
+1. Summon a invulnerable sleeping fox. Fox color depends on your foxtype. Change with /trigger foxtype
+2. Become invisible
+3. Press [Sprint](Default Ctrl) while crouching to quickly enter the [Sleepin Mode]
+4. Press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
+5. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
+6. Base exhaustion speed is returned to normal
+
+---
+
+## Trivia
+1. During [Sleepin Mode], your size is changed to the fox. You can sneak into 1-block hole with this feature
+2. During [Sleepin Mode], the fox will follow your shake and invisibility from skill Hunt
+3. Your first 3 entering of [Sleepin Mode] will activate a tutorial telling you the keybinds
+
+---
