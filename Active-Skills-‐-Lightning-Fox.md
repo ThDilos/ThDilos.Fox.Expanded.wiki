@@ -98,8 +98,6 @@ When activated (Toggled):
 ### You can't activate if you are wearing armor heavier than iron armor
 ### You have to have at least 3 bars of hunger to use this skill
 
----
-
 ## Aesthetic Effects
 ### When activated (Toggled)
 1. Play entity.lightning_bolt.thunder sound
