@@ -56,12 +56,12 @@ This Wiki explains all the powers and skills these origins have, in detail.
 
 ###  Ninetails
 * Active Skills
->1. [Power Array]
->2. [Pounce++]
->3. [Wraith Form]
->4. [Tail Pouch]
->5. [Soul Power]
->7. [Hunt++]
+>1. [Power Array](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Ninetails#power-array)
+>2. [Pounce++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Ninetails#pounce)
+>3. [Wraith Form](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Ninetails#wraith-form)
+>4. [Tail Pouch](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Ninetails#tail-pouch)
+>5. [Soul Power](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Ninetails#soul-power)
+>7. [Hunt++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Ninetails#hunt)
 * Passive Skills
 >1. [Foxiality++]
 >2. [Timidity++]
