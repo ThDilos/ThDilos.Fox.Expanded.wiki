@@ -131,7 +131,7 @@ ID: ["thorigins:fox/thfood"]
 
 ---
 
-# Weak++
+# Weak++ (Not for Default Fox)
 
 ID: ["thorigins:thweak2"]
 
