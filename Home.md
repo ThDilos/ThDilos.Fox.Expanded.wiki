@@ -38,15 +38,15 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >2. [Rocket Fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#rocket-fox)
 >3. [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#foxify)
 * Passive Skills
->1. [Aspect of the Fire]
->2. [Agility++]
->3. [Internal Heat]
->4. [Foxiality]
->5. [Fluffy]
->6. [Smol]
->7. [Unique Taste]
->8. [Timidity]
->9. [Weak++]
+>1. [Aspect of the Fire](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#aspect-of-the-fire)
+>2. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#agility)
+>3. [Internal Heat](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#internal-heat)
+>4. [Foxiality](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#foxiality)
+>5. [Fluffy](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#fluffy)
+>6. [Smol](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#smol)
+>7. [Unique Taste](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#unique-taste)
+>8. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#timidity)
+>9. [Weak++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#weak)
 * Hidden Skill
 > [Loadin_fire_fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_)
 
