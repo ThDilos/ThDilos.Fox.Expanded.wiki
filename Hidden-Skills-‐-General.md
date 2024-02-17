@@ -99,3 +99,16 @@ ID: ["thorigins:thkarma"]
 > 7. Every time the player dies -> Karma reset to 0
 3. Provide the locking of further unlocking once either Kitsune or Ninetails has being unlocked. Can be changed by using /resource command:
 > Resource Location: thorigins:thkarma_unlockable [ 0 = No unlocking / 1 = unlocking allowed ]
+
+---
+
+# Loadin_*
+
+ID: ["thorigins:*_loadin_*"]
+
+## Functions:
+This skill exists uniquely for all foxes. Each serve the same purpose:
+1. Set the default origin layer to "Element Fox"
+2. Granting the ThTransform Skill
+3. For Evolution Foxes, if the evolution is not unlocked, unlock it automatically.
+4. Coorporate the powers from the default fox with the evolution foxes, in case they use similar power with different namespace.
