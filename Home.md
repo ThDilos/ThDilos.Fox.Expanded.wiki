@@ -63,5 +63,5 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >5. [Soul Power](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Ninetails#soul-power)
 >7. [Hunt++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Ninetails#hunt)
 * Passive Skills
->1. [Foxiality++]
->2. [Timidity++]
+>1. [Foxiality++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Ninetails#foxiality)
+>2. [Timidity++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Ninetails#timidity)
