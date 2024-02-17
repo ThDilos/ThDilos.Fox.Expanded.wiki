@@ -83,7 +83,7 @@ You can mannually change the locking state for a player by using /resource comma
 
 ---
 
-#ThKarma
+# ThKarma
 
 ID: ["thorigins:thkarma"]
 
