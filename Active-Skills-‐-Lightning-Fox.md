@@ -5,8 +5,6 @@ ID: ["thorigins:lightning_fox/thdischarge"]\
 **Cooldown**: 10s
 **Activation**: Double Tap [Sneaking Key] and Hold it at the second time. Press [Primary Skill Key] to release.
 
----
-
 ## Core Effects
 When activated, charge up a 5s timer. When Timer:
 1. Before 1.67s, nothing happens
@@ -61,8 +59,6 @@ When at [Charge Level 3]:
 >* Remove fire in 25 blocks radius
 >* Deal **50** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
 
----
-
 ## Aesthetic Effects
 ### During any [Charge Level]:
 Spawn electric_spark Particles, amount and frequency is proportional to [Charge Level], Spread is equal to the damage range of respective [Charge level]
@@ -81,8 +77,6 @@ You Start Shaking, and Glowing
 ID: ["thorigins:lightning_fox/thbecome_lightning"]\
 **Key**: Secondary Skill Key (Default not bounded)\
 **Cooldown**: 1s
-
----
 
 ## Core Effects
 When activated (Toggled):
@@ -115,8 +109,6 @@ When activated (Toggled):
 5. Hide cape
 6. A blue screen overlay
 
----
-
 ## Trivia
 The "see all mobs within 50 blocks" is the almost exactly the same with the basic Hunt skill from default fox
 
@@ -127,8 +119,6 @@ The "see all mobs within 50 blocks" is the almost exactly the same with the basi
 ID: ["thorigins:lightning_fox/thelectric_beam"]\
 **Key**: Primary Skill Key (Default G)\
 **Cooldown**: 4s
-
----
 
 ## Core Effects
 Press Primary Skill Key to shoot out a laser, with distance 30 blocks:
@@ -160,8 +150,6 @@ For all non-item entities 3 blocks within the hit block:
 >>>>1. Deal 1 damage (Type: foxie_zap) to the entity
 >>>>2. Give the entities Glow effect for 2s
 
----
-
 ## Aesthetic Effects
 When shooting the beam:
 1. The beam will visualize as electric_spark particles 
@@ -171,8 +159,6 @@ Spawn wax_off Particles at the block position
 If hit an entity:
 1. Play entity.experience_orb.pickup
 2. Constantly Spawn electric_spark Particles for some time
-
----
 
 ## Trivia
 1. The pass-by damages (For those triggered because of the first entity), the damage source is the passer.\ If you hit a zombie, and there is a skeleton beside the zombie. The skeleton will think it was zombie who hit them and aggro at the zombie
@@ -188,8 +174,6 @@ ID: ["thorigins:lightning_fox/thrailgun"]\
 **Cooldown**: 20s\
 **Activation**: Hold an iron_nugget, Right Click, and Left Click **EXACTLY between 2-5 ticks** after the right click\
 There will be a blue screen overlay to tell you the proper time to shoot
-
----
 
 When initiated (Right click with iron_nugget):
 Consume the iron_nugget
@@ -217,8 +201,6 @@ ID: ["thorigins:fox/thfoxify"]\
 **Key**: Sprinting (Default Ctrl) / SaveToolbarActivator (Default C)
 **Activation**: Crouch and press [Sprinting key] / Aim at a fox and press [SaveToolbarActivator]
 
----
-
 ## Core Effects
 ### Fox Hat
 Aim at a fox within 3 blocks, press [SaveToolbarActivator](Default C) to put it on your head, and
@@ -235,8 +217,6 @@ Enter the [Sleepin] Mode:
 4. Press [Sprint](Default Ctrl) to align your fox to face in the same direction as you
 5. Press [SaveToolbarActivator](Default C) to toggle the fox visibility in your screen
 6. Base exhaustion speed is returned to normal
-
----
 
 ## Trivia
 1. During [Sleepin Mode], your size is changed to the fox. You can sneak into 1-block hole with this feature
