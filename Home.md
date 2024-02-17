@@ -51,8 +51,8 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >5. [Life Manipulation](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#life-manipulation)
 >7. [Hunt++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#hunt)
 * Passive Skills
->1. [Foxiality++]
->2. [Timidity++]
+>1. [Foxiality++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Kitsune#foxiality)
+>2. [Timidity++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Kitsune#timidity)
 
 ###  Ninetails
 * Active Skills
