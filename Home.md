@@ -7,6 +7,11 @@ This Wiki explains all the powers and skills these origins have, in detail.
 ### Skills that are SHARED by default fox and ALL fox evolutions 
 * Active Skill
 > [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#foxify)
+* Passive Skill
+>1. [Fluffy](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#fluffy)
+>2. [Smol](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#smol)
+>3. [Unique Taste](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#unique-taste)
+>4. [Weak++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#weak)
 * Hidden Skills
 >1. [Fox Sound Pack](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#fox-sound-pack)
 >2. [ThTrackers](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#thtrackers)
@@ -25,13 +30,7 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >2. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#agility)
 >3. [Enhanced Bioelectricity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#enhanced-bioelectricity)
 >4. [Foxiality](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#foxiality)
->5. [Fluffy](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#fluffy)
->6. [Smol](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#smol)
->7. [Unique Taste](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#unique-taste)
->8. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#timidity)
->9. [Weak++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#weak)
-* Hidden Skills
-> [Loadin_lightning_fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_)
+>5. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#timidity)
 
 ###  Fire Fox
 * Active Skills
@@ -42,13 +41,7 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >2. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#agility)
 >3. [Internal Heat](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#internal-heat)
 >4. [Foxiality](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#foxiality)
->5. [Fluffy](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#fluffy)
->6. [Smol](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#smol)
->7. [Unique Taste](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#unique-taste)
->8. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#timidity)
->9. [Weak++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#weak)
-* Hidden Skill
-> [Loadin_fire_fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_)
+>5. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#timidity)
 
 ###  Kitsune
 * Active Skills
@@ -61,13 +54,7 @@ This Wiki explains all the powers and skills these origins have, in detail.
 * Passive Skills
 >1. [Agility++]
 >2. [Foxiality++]
->3. [Fluffy]
->4. [Smol]
->5. [Unique Taste]
->6. [Timidity++]
->7. [Weak++]
-* Hidden Skill
-> [Loadin_kitsune](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_)
+>3. [Timidity++]
 
 ###  Ninetails
 * Active Skills
@@ -80,10 +67,4 @@ This Wiki explains all the powers and skills these origins have, in detail.
 * Passive Skills
 >1. [Agility++]
 >2. [Foxiality++]
->3. [Fluffy]
->4. [Smol]
->5. [Unique Taste]
 >6. [Timidity++]
->7. [Weak++]
-* Hidden Skills
-> [Loadin_ninetails](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_) 
