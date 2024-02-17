@@ -52,13 +52,13 @@ This Wiki explains all the powers and skills these origins have, in detail.
 
 ###  Kitsune
 * Active Skills
->1. [Power Array]
->2. [Pounce++]
->3. [Yūrei Form]
->4. [Tail Pouch]
->5. [Life Manipulation]
->6. [Foxify]
->7. [Hunt++]
+>1. [Power Array](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#power-array)
+>2. [Pounce++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#pounce)
+>3. [Yūrei Form](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#y%C5%ABrei-form)
+>4. [Tail Pouch](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#tail-pouch)
+>5. [Life Manipulation](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#life-manipulation)
+>6. [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#foxify)
+>7. [Hunt++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#hunt)
 * Passive Skills
 >1. [Agility++]
 >2. [Foxiality++]
