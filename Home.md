@@ -10,6 +10,7 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >2. [ThTrackers](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#thtrackers)
 >3. [ThTransform](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#thtransform)
 >4. [ThKarma](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#thkarma)
+>5. [Loadin_*](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_)
 
 ### Lightning Fox
 * Active Skills
