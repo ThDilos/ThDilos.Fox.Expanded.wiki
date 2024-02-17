@@ -114,6 +114,16 @@ ID: ["thorigins:fox/thfood"]
 
 ---
 
+# Weak++
+
+ID: ["thorigins:thweak2"]
+
+## Core Effects
+1. Cannot use shield
+2. Use up air twice as fast as normal when under water
+
+---
+
 # Hidden Skills
 
 ---
