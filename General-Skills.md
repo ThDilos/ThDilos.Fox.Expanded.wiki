@@ -36,6 +36,23 @@ Enter the [Sleepin] Mode:
 
 ---
 
+# Agility++ (Not for Default Fox)
+
+ID: ["thorigins:thswift_2"]
+
+## Core Effects
+1. While Sprinting, movement speed and jump height increased to 170% and 150%
+2. Ignore fall damage if your fall distance < 24
+3. By crouching when falling, reduce the fall damage by 90% if you fall more or equal to 36 blocks
+
+## Trivia
+1. Jump boost I & II will raise the threshold of fall damage ignoring, at 60 blocks at Jumpboost I and 84 blocks at Jumpboost II
+2. If jump boost is set to infinity duration, the above feature is gone. Because Origin can only detect duration up to 2147483647
+3. If No CD Cheat is enabled, the fall damage will be completely ignored
+
+---
+
+
 # Fluffy
 
 ID: ["thorigins:fox/thfluffy"]
