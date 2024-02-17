@@ -97,6 +97,11 @@ Aim at a mob within 2 blocks and press [Use] with empty hand, while crouching an
 
 ### All of these 3 active skills share the same CD of 5s
 
+## Extra Mechanics
+### Soul Collector
+1. Every mob killed will grant you 50 souls
+2. When it is not raining, and you are exposed to sky, naturally regenerate 1 soul every 5 ticks
+
 ---
 
 # Hunt++
