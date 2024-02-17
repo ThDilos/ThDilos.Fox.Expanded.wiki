@@ -107,7 +107,7 @@ ID: ["thorigins:ninetails/thhunt3"]\
 **Activation**: Double tap [Sneaking key] and Hold it at the second time
 
 ## Core Effects
-In comparison with the [Active Skill [Hunt]](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#Hunt) of the default fox:\
+In comparison with the [Active Skill [Hunt]](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#Hunt) of the default fox:
 1. Hunt Duration Doubled (5s -> 10s)
 2. The Effect of Extra Strike is buffed:
 >1. Apply an additional effect of Darkness for 2.5s
