@@ -74,6 +74,7 @@ Press [Primary Skill Key] to toggle On/Off, when activated:
 >1. Consume 1% energy
 >2. Give all mobs except yourself in 10 blocks radius Regeneration 1
 
+### Morality Booster
 Press [Primary Skill Key] While crouching to:
 1. Consume 10% energy
 2. Give all mobs except yourself in 10 blocks radius:
@@ -82,6 +83,7 @@ Press [Primary Skill Key] While crouching to:
 >3. Speed 1 30s
 >4. Luck 1 30s
 
+### Boop Heal
 Aim at a mob and press [Use] to:
 1. Consume 5% energy
 2. Heal the mob 2 hearts
