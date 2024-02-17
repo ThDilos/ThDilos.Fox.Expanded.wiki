@@ -84,7 +84,7 @@ Press [Primary Skill Key] While crouching to:
 >4. Luck 1 30s
 
 ### Boop Heal
-Aim at a mob and press [Use] to:
+Aim at a mob and press [Use] with empty hand to:
 1. Consume 5% energy
 2. Heal the mob 2 hearts
 3. Heal yourself 1 heart
