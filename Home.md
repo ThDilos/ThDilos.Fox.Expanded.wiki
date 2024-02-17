@@ -29,7 +29,7 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >8. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#timidity)
 >9. [Weak++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#weak)
 * Hidden Skills
-> []
+> [Loadin_lightning_fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_)
 
 ###  Fire Fox
 * Active Skills
@@ -46,8 +46,8 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >7. [Unique Taste]
 >8. [Timidity]
 >9. [Weak++]
-* Hidden Skills
-> []
+* Hidden Skill
+> [Loadin_fire_fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_)
 
 ###  Kitsune
 * Active Skills
@@ -66,8 +66,8 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >5. [Unique Taste]
 >6. [Timidity++]
 >7. [Weak++]
-* Hidden Skills
-> []
+* Hidden Skill
+> [Loadin_kitsune](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_)
 
 ###  Ninetails
 * Active Skills
@@ -87,4 +87,4 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >6. [Timidity++]
 >7. [Weak++]
 * Hidden Skills
-> [] 
+> [Loadin_ninetails](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#loadin_) 
