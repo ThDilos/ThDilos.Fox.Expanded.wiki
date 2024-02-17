@@ -5,6 +5,8 @@ This Wiki explains all the powers and skills these origins have, in detail.
 
 ## Index
 ### Skills that are SHARED by default fox and ALL fox evolutions 
+* Active Skill
+> [Foxify]()
 * Hidden Skills
 >1. [Fox Sound Pack](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#fox-sound-pack)
 >2. [ThTrackers](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#thtrackers)
@@ -18,7 +20,6 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >2. [Become Lightning](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#become-lightning)
 >3. [Electric Beam](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#electric-beam)
 >4. [Railgun](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#railgun)
->5. [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#foxify)
 * Passive Skills
 >1. [Lightning Combat](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#lightning-combat)
 >2. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#agility)
@@ -36,7 +37,6 @@ This Wiki explains all the powers and skills these origins have, in detail.
 * Active Skills
 >1. [Firearms](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#firearms)
 >2. [Rocket Fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#rocket-fox)
->3. [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#foxify)
 * Passive Skills
 >1. [Aspect of the Fire](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#aspect-of-the-fire)
 >2. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#agility)
@@ -57,7 +57,6 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >3. [Yūrei Form](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#y%C5%ABrei-form)
 >4. [Tail Pouch](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#tail-pouch)
 >5. [Life Manipulation](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#life-manipulation)
->6. [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#foxify)
 >7. [Hunt++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#hunt)
 * Passive Skills
 >1. [Agility++]
@@ -77,7 +76,6 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >3. [Wraith Form]
 >4. [Tail Pouch]
 >5. [Soul Power]
->6. [Foxify]
 >7. [Hunt++]
 * Passive Skills
 >1. [Agility++]
