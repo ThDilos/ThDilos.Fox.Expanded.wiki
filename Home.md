@@ -8,9 +8,10 @@ This Wiki explains all the powers and skills these origins have, in detail.
 * Active Skill
 > [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#foxify)
 * Passive Skill
->1. [Fluffy](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#fluffy)
->2. [Smol](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#smol)
->3. [Unique Taste](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#unique-taste)
+>1. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#agility-not-for-default-fox)
+>2. [Fluffy](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#fluffy)
+>3. [Smol](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#smol)
+>4. [Unique Taste](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#unique-taste)
 >4. [Weak++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/General-Skills#weak)
 * Hidden Skills
 >1. [Fox Sound Pack](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#fox-sound-pack)
@@ -27,10 +28,9 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >4. [Railgun](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Lightning-Fox#railgun)
 * Passive Skills
 >1. [Lightning Combat](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#lightning-combat)
->2. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#agility)
->3. [Enhanced Bioelectricity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#enhanced-bioelectricity)
->4. [Foxiality](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#foxiality)
->5. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#timidity)
+>2. [Enhanced Bioelectricity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#enhanced-bioelectricity)
+>3. [Foxiality](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#foxiality)
+>4. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Lightning-Fox#timidity)
 
 ###  Fire Fox
 * Active Skills
@@ -38,10 +38,9 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >2. [Rocket Fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#rocket-fox)
 * Passive Skills
 >1. [Aspect of the Fire](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#aspect-of-the-fire)
->2. [Agility++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#agility)
->3. [Internal Heat](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#internal-heat)
->4. [Foxiality](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#foxiality)
->5. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#timidity)
+>2. [Internal Heat](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#internal-heat)
+>3. [Foxiality](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#foxiality)
+>4. [Timidity](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Passive-Skills-%E2%80%90-Fire-Fox#timidity)
 
 ###  Kitsune
 * Active Skills
@@ -52,9 +51,8 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >5. [Life Manipulation](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#life-manipulation)
 >7. [Hunt++](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Kitsune#hunt)
 * Passive Skills
->1. [Agility++]
->2. [Foxiality++]
->3. [Timidity++]
+>1. [Foxiality++]
+>2. [Timidity++]
 
 ###  Ninetails
 * Active Skills
@@ -65,6 +63,5 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >5. [Soul Power]
 >7. [Hunt++]
 * Passive Skills
->1. [Agility++]
->2. [Foxiality++]
->6. [Timidity++]
+>1. [Foxiality++]
+>2. [Timidity++]
