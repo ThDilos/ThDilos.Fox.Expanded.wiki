@@ -2,8 +2,6 @@
 
 ID: ["thorigins:lightning_fox/thlightning_combat"]
 
----
-
 ## Core Effects
 1. If you are empty-handded, or holding iron-made items, your melee attack has:
 >* 1% Chance to summon a lightning_bolt at the hit entity
@@ -25,8 +23,6 @@ ID: ["thorigins:lightning_fox/thlightning_combat"]
 >1. Reduce all projectile damage received by 50%
 >2. Reduce all melee damage received by 30%
 
----
-
 ## Trivia
 This Skill is a giant mass and I'm ashamed for creating this abomination
 
@@ -36,14 +32,10 @@ This Skill is a giant mass and I'm ashamed for creating this abomination
 
 ID: ["thorigins:thswift_2"]
 
----
-
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 170% and 150%
 2. Ignore fall damage if your fall distance < 24
 3. By crouching when falling, reduce the fall damage by 90% if you fall more or equal to 36 blocks
-
----
 
 ## Trivia
 1. Jump boost I & II will raise the threshold of fall damage ignoring, at 60 blocks at Jumpboost I and 84 blocks at Jumpboost II
@@ -55,8 +47,6 @@ ID: ["thorigins:thswift_2"]
 # Enhanced Bioelectricity
 
 ID: ["thorigins:lightning_fox/thlightning_traits"]
-
----
 
 ## Core Effects
 1. Immune to Lightning_bolt and Foxie_zap damages
@@ -70,8 +60,6 @@ ID: ["thorigins:lightning_fox/thlightning_traits"]
 # Foxiality
 
 ID: ["thorigins:fox/thfoxiality"]
-
----
 
 ## Core Effects
 1. Permanent Night Vision with strength 0.5
@@ -91,8 +79,6 @@ ID: ["thorigins:fox/thfoxiality"]
 12. Damage you receive from Blazeborn origins increased to 115% (Manually give something tag "foxie_predator" will add that entity to this group)
 13. When empty hand, break shovel-specialised blocks at 1000% speed (with claws >:3)
 
----
-
 ## Trivia
 1. The "Right-click to get fox item" is not available to Version 1.18.2
 2. Wolves and polar bears will not be angry at you if you are in creative mode. But you'll still be affected by Fear effect
@@ -103,8 +89,6 @@ ID: ["thorigins:fox/thfoxiality"]
 # Fluffy
 
 ID: ["thorigins:fox/thfluffy"]
-
----
 
 ## Core Effects
 1. Received Fire damage increases to 150%
@@ -118,14 +102,10 @@ Reduce Movement speed by 20% (Avoid by wearing armors with total water_protectio
 **Snowed Effect**:
 None, purely aesthetic
 
----
-
 ## Extra Mechanics
 ### Evaporation:
 When no longer in rain, in water, powder snow and snowfall, remove wetness and snowness counter (used for soaked and snowed effects) by 1 per second\
 When light level > 12, on magma block or exposed to the sun, the wetness and snowness counter is remove at 5 per second instead
-
----
 
 ## Aesthetic Effects
 ### When Soaked, and not in water/under rain: (Crouch to hide effects)
@@ -140,8 +120,6 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 3. Play wolf.shake sound
 4. Remove Snowed effect
 
----
-
 ## Trivia
 1. This skill is highly aesthetic
 2. I don't know how to stop entity from falling into powder snow, which foxes should be able to do. So you can climb them instead
@@ -153,8 +131,6 @@ When light level > 12, on magma block or exposed to the sun, the wetness and sno
 
 ID: ["thorigins:fox/thsmol"]
 
----
-
 ## Core Effects
 1. Shrink to 70% of Normal Size
 2. Max Health reduces to 8 hearts
@@ -165,8 +141,6 @@ ID: ["thorigins:fox/thsmol"]
 # Unique Taste
 
 ID: ["thorigins:fox/thfood"]
-
----
 
 ## Core Effects
 1. Glow berries and Sweet berries will now provide 4 extra foodpoints and 16 extra saturations
@@ -194,8 +168,6 @@ ID: ["thorigins:fox/thfood"]
 
 ID: ["thorigins:fox/thshy"]
 
----
-
 ## Core Effects
 When meeting certain conditions, apply "Fear" effect **Every Tick**
 
@@ -216,8 +188,6 @@ When meeting certain conditions, apply "Fear" effect **Every Tick**
 * In the Nether / In the End
 * 18 blocks near an entity with tag "foxiefear" but without tag "foxietrust"
 
----
-
 ## Extra Mechanics
 ### Fear Conquerer
 Conquer most fears in various ways:
@@ -230,8 +200,6 @@ Conquer most fears in various ways:
 >* In the Nether: Stay in the Nether for 10 irl minutes. (Or equipping elytra / Have fire_resistance / Equipping Armors with Fire_protection level sum >=4)
 >* In the End: Stay in the End for 10 irl minutes. (Or equipping elytra)
 
----
-
 ## Aesthetic Effects
 ### When Current Health is less than 3 hearts
 Spawn dust_color_transition particle (Red colored), Crouch to hide it.
@@ -241,8 +209,6 @@ Spawn dust_color_transition particle (Red colored), Crouch to hide it.
 # Weak++
 
 ID: ["thorigins:thweak2"]
-
----
 
 ## Core Effects
 1. Cannot use shield
