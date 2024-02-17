@@ -34,9 +34,9 @@ This Wiki explains all the powers and skills these origins have, in detail.
 
 ###  Fire Fox
 * Active Skills
->1. [Firearms]
->2. [Rocket Fox]
->3. [Foxify]
+>1. [Firearms](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#firearms)
+>2. [Rocket Fox](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#rocket-fox)
+>3. [Foxify](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Active-Skills-%E2%80%90-Fire-Fox#foxify)
 * Passive Skills
 >1. [Aspect of the Fire]
 >2. [Agility++]
