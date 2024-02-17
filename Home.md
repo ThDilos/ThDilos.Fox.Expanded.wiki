@@ -6,10 +6,10 @@ This Wiki explains all the powers and skills these origins have, in detail.
 ## Index
 ### Skills that are SHARED by default fox and ALL fox evolutions 
 * Hidden Skills
->1. [Fox Sound Pack]
->2. [ThTrackers]
->3. [ThTransform]
->4. [ThKarma]
+>1. [Fox Sound Pack](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#fox-sound-pack)
+>2. [ThTrackers](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#thtrackers)
+>3. [ThTransform](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#thtransform)
+>4. [ThKarma](https://github.com/ThDilos/UnRealistic-Fox-Origin/wiki/Hidden-Skills-%E2%80%90-General#thkarma)
 
 ### Lightning Fox
 * Active Skills
