@@ -1,0 +1,123 @@
+# Power Array
+
+ID: ["thorigins:ninetails/thchoice"]\
+**Key**: Secondary Skill Key (Default not bounded)
+
+## Core Effects
+Press [Secondary Skill Key] to choose which Active Skill to activate\
+> Pounce++ (Default 0)\
+> Wraith Form (1)\
+> Tail Pouch (2)\
+> Soul Power (3)
+
+---
+
+# Pounce++
+
+ID: ["thorigins:ninetails/thdash3"]\
+**Key**: Primary Skill Key (Default G)
+
+## Core Effects
+In comparison with the [Active Skill [Pounce]](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#pounce) of the default fox:
+1. Entity reach added (From 1.15 to 1.30)
+2. Food consumption reduces to 20% of the originals
+3. Cooldown reduced (1.5s -> 1.0s)
+4. Pounce damage bonus increased (Base 0.5 -> 0.75)
+5. Magnetoreception-Enhanced Pounce Damage Bonus Increased (Base *2)
+6. Combo will reset main pounce instead of second pounce
+
+Other effects are unchanged
+
+---
+
+# Wraith Form
+
+ID: ["thorigins:ninetails/thphasing"]\
+**Key**: Primary Skill Key (Default G)
+
+## Core Effects
+Press [Primary Skill Key] to toggle into this form:
+1. Phasing
+2. Walk on Air
+3. Can climb on air
+4. Press Shift to sink down
+5. Cannot melee hit, constant weakness 100
+6. Cannot use bow / crossbow / trident
+7. Reduce all incoming damage by 25%
+8. Drain 1 Soul every 2 ticks
+
+## Trivia
+In this form, you are about 1/2 faster than Kitsune's [Yūrei Form]
+
+---
+
+# Tail Pouch
+
+ID: ["thorigins:ninetails/thstorage2"]
+**Key**: Primary Skill Key (Default G)
+
+## Core Effects
+Open up a 9-slots inventory that keeps items upon death
+
+---
+
+# Soul Power
+
+ID: ["thorigins:ninetails/thsoul_power"]\
+**Key**: Primary Skill Key (Default G) + Sneak (Default Shift) + Use (Default Right-Click)
+
+## Core Effect
+
+### Soul Beam
+Press [Primary Skill Key] to shoot a beam, distance 15 blocks:
+1. Drain 100 soul (Out of Maximum of 1000)
+2. If hit a mob:
+>1. Deal 8 damage (Type: Magic), unblockable, bypasses_armor
+>2. Apply effects to the mob:
+>>1. Weakness 1 for 10s
+>>2. Nausea 1 for 10s
+>>3. Blindness 1 for 5s
+>>4. Regeneration 1 for 5s
+
+### Soul Enhancement
+Press [Primary Skill Key] while crouching to:
+1. Drains 100 soul
+2. Apply effects to yourself:
+>1. Strength 2 for 60s
+>2. Speed 2 for 60s
+>3. Resistance 1 for 60s
+>4. Haste 1 for 60s
+>5. Luck 2 for 60s
+
+### Soul Grabbing
+Aim at a mob within 2 blocks and press [Use] with empty hand, while crouching and not moving to:
+1. Gain 50 souls
+2. Deal 4 damage (Type: Magic), unblockable, bypasses_armor, to the mob
+3. Apply Effect: Wither 1 for 5s
+
+### All of these 3 active skills share the same CD of 5s
+
+---
+
+# Hunt++
+
+ID: ["thorigins:ninetails/thhunt3"]\
+**Key**: Sneaking (Default Shift)\
+**Cooldown**: None\
+**Activation**: Double tap [Sneaking key] and Hold it at the second time
+
+## Core Effects
+In comparison with the [Active Skill [Hunt]](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#Hunt) of the default fox:\
+1. Hunt Duration Doubled (5s -> 10s)
+2. The Effect of Extra Strike is buffed:
+>1. Apply an additional effect of Darkness for 2.5s
+>2. Damage dealt increased (3 -> 5)
+>3. Hunt phase prolong increased (1.5s -> 2.5s)
+>4. Saturation and Foodpoint gained increased (2 -> 4)
+>5. Heal you 1 heart
+3. Damage bonus of daytime is removed, instead, it is always midnight bonus
+4. Damage bonus of midnight is doubled (Base * 2)
+5. During Hunt, all incoming damage reduces by 25%
+6. Sense Effect will continue until hunt is over
+
+Other effects are unchanged
