@@ -127,11 +127,3 @@ Conquer most fears in various ways:
 Spawn dust_color_transition particle (Red colored), Crouch to hide it.
 
 ---
-
-# Weak++
-
-ID: ["thorigins:thweak2"]
-
-## Core Effects
-1. Cannot use shield
-2. Use up air twice as fast as normal when under water
