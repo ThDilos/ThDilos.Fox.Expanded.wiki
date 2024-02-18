@@ -16,9 +16,9 @@ When activated, charge up a 5s timer. When Timer:
 
 When at [Charge Level 1]:
 1. All entities within 10 blocks glow red
-2. Every 5 ticks, deal 2 damage (Type: Foxie_zap) to all non-item entities within 2 blocks
+2. Every 5 ticks, deal 1 damage (Type: Foxie_zap) to all non-item entities within 2 blocks
 3. Every 5 ticks, apply slowness 2 for 2s to all non-item entities within 10 blocks
-3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 5 damage (Type: Foxie_zap) to attacker
+3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 1 damage (Type: Foxie_zap) to attacker
 4. When you are hit by projectile, reset [Charge Level] and trigger cooldown
 5. Press [Primary Skill Key] to:
 >* Summon Lightning_bolt in 10 blocks radius
@@ -31,9 +31,9 @@ When at [Charge Level 1]:
 
 When at [Charge Level 2]:
 1. All entities within 20 blocks glow red
-2. Every 5 ticks, deal 4 damage (Type: Foxie_zap) to all non-item entities within 2 blocks 
+2. Every 5 ticks, deal 1 damage (Type: Foxie_zap) to all non-item entities within 2 blocks 
 3. Every 5 ticks, apply slowness 2 for 2s to all non-item entities within 20 blocks
-3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 10 damage (Type: Foxie_zap) to attacker
+3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 2 damage (Type: Foxie_zap) to attacker
 4. When you are hit by projectile, reset [Charge Level] and trigger cooldown
 5. Press [Primary Skill Key] to:
 >* Summon Lightning_bolt in 20 blocks radius
@@ -46,9 +46,9 @@ When at [Charge Level 2]:
 
 When at [Charge Level 3]:
 1. All entities within 20 blocks glow red
-2. Every 5 ticks, deal 4 damage (Type: Foxie_zap) to all non-item entities within 2 blocks 
+2. Every 5 ticks, deal 1 damage (Type: Foxie_zap) to all non-item entities within 2 blocks 
 3. Every 5 ticks, apply slowness 2 for 2s to all non-item entities within 20 blocks
-3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 15 damage (Type: Foxie_zap) to attacker
+3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 3 damage (Type: Foxie_zap) to attacker
 4. When you are hit by projectile, reset [Charge Level] and trigger cooldown
 5. Press [Primary Skill Key] to:
 >* Summon Lightning_bolt in 20 blocks radius
@@ -57,7 +57,7 @@ When at [Charge Level 3]:
 >* Give yourself effects "blindness" and "slowness" for 1s
 >* Remove all lightning in 20 blocks radius
 >* Remove fire in 25 blocks radius
->* Deal **50** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
+>* Deal **30** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
 
 ## Aesthetic Effects
 ### During any [Charge Level]:
@@ -92,7 +92,7 @@ When activated (Toggled):
 >1. Put out fire in 3 blocks radius every tick
 >2. Check for mobs within 3 blocks radius, if there is:
 >>* Summon Lightning_bolt on them
->>* Deal 8 damage (Type: Lightning_bolt) to them
+>>* Deal 2 damage (Type: Lightning_bolt) to them
 >>* There is a 1s cooldown for this effect to be triggered again
 
 ### You can't activate if you are wearing armor heavier than iron armor
@@ -121,25 +121,25 @@ ID: ["thorigins:lightning_fox/thelectric_beam"]\
 ## Core Effects
 Press Primary Skill Key to shoot out a laser, with distance 30 blocks:
 * If hit an entity:
->1. Deal 3 damage (Type: foxie_zap) to the entity
+>1. Deal 1 damage (Type: foxie_zap) to the entity
 >2. Set the entity on fire for 5s
 >3. Give the entity Glow effect for 2s
 >4. After 4 ticks, for all non-item entities within 5 blocks:
->>1. Deal 3 damage (Type: foxie_zap) to the entity
+>>1. Deal 1 damage (Type: foxie_zap) to the entity
 >>2. Give the entities Glow effect for 2s
 >>3. After 4 ticks, for all non-item entities within 4 blocks:
->>>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>>1. Deal 1 damage (Type: foxie_zap) to the entity
 >>>2. Give the entities Glow effect for 2s
 >>>3. After 4 ticks, for all non-item entities within 3 blocks:
->>>>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>>>1. Deal 1 damage (Type: foxie_zap) to the entity
 >>>>2. Give the entities Glow effect for 2s
 
 * If hit a block:
 For all non-item entities 3 blocks within the hit block:
->1. Deal 3 damage (Type: foxie_zap) to the entity
+>1. Deal 1 damage (Type: foxie_zap) to the entity
 >2. Give the entity Glow effect for 2s
 >3. After 3 ticks, for all non-item entities within 4 blocks:
->>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>1. Deal 1 damage (Type: foxie_zap) to the entity
 >>2. Give the entities Glow effect for 2s
 >>3. After 4 ticks, for all non-item entities within 4 blocks:
 >>>1. Deal 1 damage (Type: foxie_zap) to the entity
@@ -182,9 +182,9 @@ If Successful Triggered (Timing is right / Activate successfully):
 3. Trigger the cooldown
 4. Shoot out a laser, max range = 100 blocks
 5. Along the laser: summon instant-exploding creepers every step, with Explosion Radius = 1.5
-6. If hit blocks: Spawn 15 Instant-Exploding TNTs in 2 blocks radius of the target block
+6. If hit blocks: Spawn 1 Instant-Exploding TNT in the target block
 7. If hit entity:
->1. Deal 100 Damage (Type: FlyintoWall)
+>1. Deal 30 Damage (Type: FlyintoWall)
 >2. Summon an instant-exploding creeper, with Explosion Radius = 2
 >3. Knock back the entity
 
