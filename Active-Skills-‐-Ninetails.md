@@ -22,7 +22,7 @@ In comparison with the [Active Skill [Pounce]](https://github.com/ThDilos/Realis
 1. Entity reach added (From 1.15 to 1.30)
 2. Food consumption reduces to 20% of the originals
 3. Cooldown reduced (1.5s -> 1.0s)
-4. Pounce damage bonus increased (Base 0.5 -> 0.75)
+4. Pounce damage bonus increased (Base 0.5 -> 0.6)
 5. Magnetoreception-Enhanced Pounce Damage Bonus Increased (Base *2)
 6. Combo will reset main pounce instead of second pounce
 
@@ -83,8 +83,8 @@ Press [Primary Skill Key] to shoot a beam, distance 15 blocks:
 Press [Primary Skill Key] while crouching to:
 1. Drains 100 soul
 2. Apply effects to yourself:
->1. Strength 2 for 60s
->2. Speed 2 for 60s
+>1. Strength 1 for 60s
+>2. Speed 1 for 60s
 >3. Resistance 1 for 60s
 >4. Haste 1 for 60s
 >5. Luck 2 for 60s
@@ -95,12 +95,17 @@ Aim at a mob within 2 blocks and press [Use] with empty hand, while crouching an
 2. Deal 4 damage (Type: Magic), unblockable, bypasses_armor, to the mob
 3. Apply Effect: Wither 1 for 5s
 
+### Soul Converting
+Hold Empty Bottles, hold [Use]:
+1. Convert the empty bottle into experience bottle
+2. Consume 50 souls
+
 ### All of these 3 active skills share the same CD of 5s
 
 ## Extra Mechanics
 ### Soul Collector
 1. Every mob killed will grant you 50 souls
-2. When it is not raining, and you are exposed to sky, naturally regenerate 1 soul every 5 ticks
+2. When it is not raining, and you are exposed to sky, naturally regenerate 1 soul every 20 ticks
 
 ---
 
@@ -116,13 +121,13 @@ In comparison with the [Active Skill [Hunt]](https://github.com/ThDilos/Realisti
 1. Hunt Duration Doubled (5s -> 10s)
 2. The Effect of Extra Strike is buffed:
 >1. Apply an additional effect of Darkness for 2.5s
->2. Damage dealt increased (3 -> 5)
+>2. Damage dealt increased (3 -> 4)
 >3. Hunt phase prolong increased (1.5s -> 2.5s)
->4. Saturation and Foodpoint gained increased (2 -> 4)
->5. Heal you 1 heart
+>4. Saturation and Foodpoint gained increased (2 -> 2.5/2)
+>5. Heal you 0.5 heart
 3. Damage bonus of daytime is removed, instead, it is always midnight bonus
-4. Damage bonus of midnight is doubled (Base * 2)
-5. During Hunt, all incoming damage reduces by 25%
+4. Damage bonus of midnight is doubled (Base: 0.125 -> 0.13)
+5. During Hunt, all incoming damage reduces by 15%
 6. Sense Effect will continue until hunt is over
 
 Other effects are unchanged
