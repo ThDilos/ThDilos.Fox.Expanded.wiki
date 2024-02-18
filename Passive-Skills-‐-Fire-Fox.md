@@ -56,17 +56,16 @@ ID: ["thorigins:fire_fox/thtemperature"]
 >> Speed 1 for 10s
 >6. If Temperature >= 15000:
 >>1. Speed 1 for 10s
->>2. Strength 2 for 10s
+>>2. Strength 1 for 10s
 >7. If Temperature >= 16500:
 >>1. Speed 1 for 10s
->>2. Strength 3 for 10s
->>3. Saturation for 10s
->>4. Regeneration 1 for 10s
+>>2. Strength 1 for 10s
+>>3. Regeneration 1 for 10s
 >8. If Temperature >= 18000:
 >>1. Speed 1 for 10s
->>2. Strength 3 for 10s
+>>2. Strength 1 for 10s
 >>3. Saturation for 10s
->>4. Regeneration 2 for 10s
+>>4. Regeneration 1 for 10s
 2. Give / take away your temperature in under certain situations
 >1. In nether: Every 2 ticks + 2 Temperature
 >2. On a magma block: Every 2 ticks + 3 Temperature
