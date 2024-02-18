@@ -5,23 +5,23 @@ ID: ["thorigins:lightning_fox/thlightning_combat"]
 ## Core Effects
 1. If you are empty-handded, or holding iron-made items, your melee attack has:
 >* 1% Chance to summon a lightning_bolt at the hit entity
->* 99% Chance to deal 3 damage (Type: foxie_zap) to the entity after 5 ticks
+>* 99% Chance to deal 1 damage (Type: foxie_zap) to the entity after 5 ticks
 2. If you are wearing nothing, or iron armors, or mixes. AND hit by attacker who is NOT holding nothing, iron-made items:
->* 19% Chance to deal 2 damage (Type: foxie_zap) to the attacker
+>* 19% Chance to deal 1 damage (Type: foxie_zap) to the attacker
 >* 20% Chance to apply slowness 1 for 5s to the attacker
 >* 1% Chance to drop whatever the attacker is currently holding
 >* 60% Chance nothing will happen
 3. If you are wearing at least 1 piece of iron armor, and the rest is empty. AND hit by attacker who is holding nothing, iron-made items:
->* 39% Chance to deal 3 damage (Type: foxie_zap) to the attacker
+>* 39% Chance to deal 1 damage (Type: foxie_zap) to the attacker
 >* 39% Chance to apply slowness 1 for 5s to the attacker
 >* 2% Chance to drop whatever the attacker is currently holding
 >* 20% Chance nothing will happen
 4. If you are wearing nothing, AND the attacker is hitting you with empty hand:
->* Deal 4 damage (Type: foxie_zap) to the attacker
+>* Deal 1 damage (Type: foxie_zap) to the attacker
 >* Apply slowness 1 for 5s to the attacker
 5. Whenever you are sneaking:
->1. Reduce all projectile damage received by 50%
->2. Reduce all melee damage received by 30%
+>1. Reduce all projectile damage received by 25%
+>2. Reduce all melee damage received by 10%
 
 ## Trivia
 This Skill is a giant mass and I'm ashamed for creating this abomination
