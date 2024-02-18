@@ -227,6 +227,8 @@ You can mannually change the locking state for a player by using /resource comma
 > Ninetails: thorigins:thtransform_lock_ninetails
 3. Tracking the values of Temperature and Souls for fire fox and ninetails. So they won't be resetted upon transformation.
 4. Granting the thkarma power
+5. Determine whether a certain player can transform, by using command
+/resource set [Player] thorigins:thtransform_transformable [ 0 = Disabled /1 = Enabled ]
 
 ---
 
@@ -258,4 +260,4 @@ This skill exists uniquely for all foxes. Each serve the same purpose:
 1. Set the default origin layer to "Element Fox"
 2. Granting the ThTransform Skill
 3. For Evolution Foxes, if the evolution is not unlocked, unlock it automatically.
-4. Coorporate the powers from the default fox with the evolution foxes, in case they use similar power with different namespace.
+4. Incoorporate the powers from the default fox with the evolution foxes, in case they use similar power with different namespace.
