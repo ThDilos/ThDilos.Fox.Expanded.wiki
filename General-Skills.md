@@ -42,7 +42,7 @@ ID: ["thorigins:thswift_2"]
 
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 170% and 150%
-2. Ignore fall damage if your fall distance < 24
+2. Ignore fall damage if your fall distance < 36
 3. By crouching when falling, reduce the fall damage by 90% if you fall more or equal to 36 blocks
 
 ## Trivia
