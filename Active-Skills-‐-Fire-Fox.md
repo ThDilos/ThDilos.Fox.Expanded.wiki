@@ -67,7 +67,7 @@ ID: ["thorigins:fire_fox/ththrust"]
 2. Reduce temperature
 
 ### If the player received >4 damages from falling / flyintowall when in flight state:
-1. The damages reduce by 70%
+1. The damages reduce by 30%
 AND\
 If the player has chosen a fire magic (From Inferno Cannon), and is holding space before impact:\
 Create an explosion, with power 5, creating fire at the player's location
