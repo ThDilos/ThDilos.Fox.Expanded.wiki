@@ -42,8 +42,9 @@ ID: ["thorigins:thswift_2"]
 
 ## Core Effects
 1. While Sprinting, movement speed and jump height increased to 170% and 150%
-2. Ignore fall damage if your fall distance < 36
-3. By crouching when falling, reduce the fall damage by 90% if you fall more or equal to 36 blocks
+2. If you sprint with empty hand, you get an additional 10% speed boost
+3. Ignore fall damage if your fall distance < 36
+4. By crouching when falling, reduce the fall damage by 90% if you fall more or equal to 36 blocks
 
 ## Trivia
 1. Jump boost I & II will raise the threshold of fall damage ignoring, at 60 blocks at Jumpboost I and 84 blocks at Jumpboost II
