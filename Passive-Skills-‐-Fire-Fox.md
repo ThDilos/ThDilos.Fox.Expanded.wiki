@@ -4,7 +4,7 @@ ID: ["thorigins:fire_fox/thfire_aspect"]
 
 ## Core Effects
 1. Invulnerable against fire damage
-2. Take 80% less explosion damage
+2. Take 70% less explosion damage
 3. Able to creative flight in lava
 4. See better under lava
 5. Lava will constantly give you regeneration 1 for 10s
