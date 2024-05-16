@@ -75,9 +75,13 @@ Press [Primary Skill Key] to shoot a beam, distance 15 blocks:
 >1. Deal 8 damage (Type: Magic), unblockable, bypasses_armor
 >2. Apply effects to the mob:
 >>1. Weakness 1 for 10s
->>2. Nausea 1 for 10s
->>3. Blindness 1 for 5s
->>4. Regeneration 1 for 5s
+>>2. Add [Curse]
+
+[Curse] Effect:
+1. For the next 10s, damage receives from Ninetails Origin is increased by 25%
+2. If hit by a Ninetails Origin player:
+>1. Gain Slowness 1 & Weakness 1 for 3s
+>2. The Ninetails Origin player gain 10 soul
 
 ### Soul Enhancement
 Press [Primary Skill Key] while crouching to:
