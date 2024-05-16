@@ -238,7 +238,7 @@ You can mannually change the locking state for a player by using /resource comma
 ID: ["thorigins:thkarma"]
 
 ## Functions:
-1. Provide the positive and negative karma meters for the unlocking of Kitsune and Ninetails
+1. Provide the positive and negative karma meters for the unlocking of Kitsune and Ninetails (Both at 200%)
 2. Change the karma based on the player's in-game doings:
 > 1. Every 24000 ticks of surviving -> Karma **Magnitude** + 20%. When under moon, the tick will run at 5 times faster
 > 2. Every undead mob killed -> Karma **Magnitude** + 0.5% 
