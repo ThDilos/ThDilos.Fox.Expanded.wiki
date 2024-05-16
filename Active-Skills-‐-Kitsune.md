@@ -37,7 +37,7 @@ ID: ["thorigins:kitsune/thphasing"]\
 **Key**: Primary Skill Key (Default G)
 
 ## Core Effects
-Press [Primary Skill Key] to toggle into this form, with a time limit of 30s:
+Press [Primary Skill Key] to toggle into this form, consuming 1 soul every 2 ticks:
 1. Phasing
 2. Walk on Air
 3. Can climb on air
@@ -64,8 +64,8 @@ ID: ["thorigins:kitsune/thheal"]\
 **Key**: Primary Skill Key (Default G) + Sneak (Default Shift) + Use (Default Right-Click)
 
 ## Core Effects
-### A Standalone Energy System for this Skill
-Energy will regenerate itself if no skill is used for 5s
+### This Skill uses souls as energy source
+Souls will regenerate itself if no skill is used for 5s
 
 ### Healing Circle
 Press [Primary Skill Key] to toggle On/Off, when activated:
@@ -73,6 +73,7 @@ Press [Primary Skill Key] to toggle On/Off, when activated:
 2. Every 0.5s:
 >1. Consume 1% energy
 >2. Give all mobs except yourself in 10 blocks radius Regeneration 1
+>3. Deal 3 magic damage to all undead mobs within 10 blocks
 
 ### Morality Booster
 Press [Primary Skill Key] While crouching to:
