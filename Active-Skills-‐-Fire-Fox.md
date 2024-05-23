@@ -14,6 +14,9 @@ Press [Secondary Skill Key] to switch among the fire magics:
 > Fireballs (Explosive) (2)\
 > Heat Laser (3)\
 > Big Laser (4)
+
+Then, press [Primary Skill Key] to warm up and cast\
+You can't move or jump when warming up
 ### Firecharges:
 1. Shoot out fire charges at a fast rate and bullet speed
 2. If sneaking, you'll have less bullet spread
@@ -45,7 +48,8 @@ Press [Secondary Skill Key] to switch among the fire magics:
 4. Every firing will reduce temperature by 3000
 
 ## Trivia
-No CD cheat will instantly charge up the big laser
+1. No CD cheat will instantly charge up the big laser
+2. When you are hit, your warming up meter is disrupted and reset, effectively interrupt your shooting for 1s or so
 
 ---
 
