@@ -51,7 +51,7 @@ No CD cheat will instantly charge up the big laser
 
 # Flame Wings
 
-ID: ["thorigins:fire_fox/ththrust"]
+ID: ["thorigins:fire_fox/ththrust"]\
 **Key**: Jump (Default Space)
 
 ## Core Effects
