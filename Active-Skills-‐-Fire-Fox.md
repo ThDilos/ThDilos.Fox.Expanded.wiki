@@ -9,10 +9,10 @@ ID: ["thorigins:fire_fox/thcannon"]\
 
 ## Core Effects
 Press [Secondary Skill Key] to switch among the fire magics:
-> Default Not Selected (0)
-> Firecharges (Small) (1)
-> Fireballs (Explosive) (2)
-> Heat Laser (3)
+> Default Not Selected (0)\
+> Firecharges (Small) (1)\
+> Fireballs (Explosive) (2)\
+> Heat Laser (3)\
 > Big Laser (4)
 ### Firecharges:
 1. Shoot out fire charges at a fast rate and bullet speed
