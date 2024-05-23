@@ -21,7 +21,7 @@ Press [Secondary Skill Key] to switch among the fire magics:
 
 ### Fireballs:
 1. Shoot out fire balls, at a slower rate and bullet speed
-2. The fireball explode upon impact with
+2. The fireball explode upon impact
 2. Every firing will reduce temperature
 
 ### Heat Laser
