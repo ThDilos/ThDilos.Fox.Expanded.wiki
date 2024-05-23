@@ -1,8 +1,8 @@
 # Inferno Cannon
 
 ID: ["thorigins:fire_fox/thcannon"]\
-**Key**: Primary Skill Key (Default G) + Secondary Skill Key (Default not bounded)
-**Cooldown**: 
+**Key**: Primary Skill Key (Default G) + Secondary Skill Key (Default not bounded)\
+**Cooldown**: None, but with a 1s warm up time before shooting
 > Switching: none 
 > Warming up: 1s
 **Activation**: Press [Secondary Skill Key] to switch among the fire magics. Hold [Primary Skill Key] to warm up and launch
