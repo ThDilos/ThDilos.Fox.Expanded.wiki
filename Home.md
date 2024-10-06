@@ -2,8 +2,8 @@
 This Wiki explains all the powers and skills these origins have, in detail.
 
 ## 6 Oct 2024:
-## This wiki is outdated, i dont have time to make changes to it rn
-## maybe come back later after a few days? :3
+This wiki is outdated, i dont have time to make changes to it rn\
+maybe come back later after a few days? :3
 
 ---
 
