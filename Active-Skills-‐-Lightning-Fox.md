@@ -2,7 +2,7 @@
 
 ID: ["thorigins:lightning_fox/thdischarge"]\
 **Key**: Primary Skill Key (Default G) + Sneaking (Default Shift)\
-**Cooldown**: 10s
+**Cooldown**: 10s\
 **Activation**: Double Tap [Sneaking Key] and Hold it at the second time. Press [Primary Skill Key] to release.
 
 ## Core Effects
@@ -61,7 +61,7 @@ When at [Charge Level 3]:
 
 ## Aesthetic Effects
 ### During any [Charge Level]:
-Spawn electric_spark Particles, amount and frequency is proportional to [Charge Level], Spread is equal to the damage range of respective [Charge level]
+Spawn electric_spark Particles, amount, spread and frequency is proportional to [Charge Level]\
 
 ### When charge is disrupted by melee:
 1. Play item.totem.use sound
