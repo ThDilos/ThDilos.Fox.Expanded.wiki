@@ -1,21 +1,20 @@
+# These are skills that appear more than once in the Evolution Foxes, for easy reference.
+
 # Passive Skills
 
 ---
 
 # Agility++
 
-ID: ["thorigins:thswift_2"]
+ID: ["thorigins:thswift2"]
 
 ## Core Effects
-1. While Sprinting, movement speed and jump height increased to 170% and 150%
-2. If you sprint with empty hand, you get an additional 10% speed boost
-3. Ignore fall damage if your fall distance < 36
-4. By crouching when falling, reduce the fall damage by 90% if you fall more or equal to 36 blocks
+An upgrade to the parameters of Basic Fox's [Agility](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#agility)
+1. While Sprinting, movement speed and jump height increased to **170%** and **150%**
+2. Ignore fall damage if your fall distance < **36**
+3. By crouching when falling, reduce the fall damage you took by **90%**
 
-## Trivia
-1. Jump boost I & II will raise the threshold of fall damage ignoring, at 60 blocks at Jumpboost I and 84 blocks at Jumpboost II
-2. If jump boost is set to infinity duration, the above feature is gone. Because Origin can only detect duration up to 2147483647
-3. If No CD Cheat is enabled, the fall damage will be completely ignored
+Other effects remain unchanged
 
 ---
 
