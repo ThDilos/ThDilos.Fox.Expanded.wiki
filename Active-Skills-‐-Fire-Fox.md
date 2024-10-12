@@ -85,3 +85,8 @@ If fire power >2\
 >Create an explosion, with power 5, creating fire at the player's location
 
 ---
+
+# Foxify
+Same as Base Fox's [[Foxify](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Active-Skills#foxify)]
+
+---
