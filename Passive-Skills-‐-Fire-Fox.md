@@ -71,7 +71,7 @@ Falling:
 >5. In powder snow: - 150 Temperature
 
 ## Aesthetic Effect
-If temperature <= 1000: Shaking
+If temperature <= 1000: Shaking\
 If temperature <= 500: Your skin turns Blue-ish and start **FREEZING**
 
 ---
@@ -88,7 +88,7 @@ ID: ["thorigins:fire_fox/thfluffy2"]
 
 ## Core Effects:
 ### From Base Fox's [[Fluffy](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#fluffy)]:
-Freeze Immunity condition changed, only immune to freezing damage when either:
+Freeze Immunity condition changed, only immune to freezing damage when **either**:
 >1. Temperature is > 100 (1%)
 >2. Your fur is not drenched / snowed
 
@@ -123,8 +123,6 @@ Same as Base Fox's [[Fast-Paced](https://github.com/ThDilos/ThDilos.Fox.Origin/w
 ---
 
 # Timidity
-
-ID: ["thorigins:fox/thshy"]
 
 Same as Base Fox's [[Timidity](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#timidity)]
 
