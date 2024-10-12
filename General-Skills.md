@@ -21,10 +21,10 @@ Other effects remain unchanged
 # Weak++ (Not for Default Fox)
 
 ID: ["thorigins:thweak2"]
+From Basic Fox's [Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak):
+Removed Heavy Armor Restrictions
 
-## Core Effects
-1. Cannot use shield
-2. Use up air twice as fast as normal when under water
+Other effects remain unchanged
 
 ---
 
