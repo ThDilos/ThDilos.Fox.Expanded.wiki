@@ -82,20 +82,20 @@ ID: ["thorigins:lightning_fox/thbecome_lightning"]\
 When activated (Toggled):
 1. Every tick drains 0.1 foodpoint
 2. Base Exhausion * 20
-3. Incoming Damage received increases by 50%
-4. When touching water, receive damage. Can be delayed by wearing water protection armors
+3. Incoming Damage received increases by 100%
+4. When touching water, receive 2 damage. Can be delayed by wearing water protection armors
 5. Being able to swim and climb in air
 6. Swim Speed increases by 1000%
 7. Able to see all mobs within 50 blocks
 8. Neglect dolphin grace effect
 9. When in swimming state:
 >1. Put out fire in 3 blocks radius every tick
->2. Check for mobs within 3 blocks radius, if there is:
+>2. Check for mobs within 2 blocks radius, if there is:
 >>* Summon Lightning_bolt on them
->>* Deal 2 damage (Type: Lightning_bolt) to them
+>>* Deal 1 damage (Type: Lightning_bolt) to them
 >>* There is a 1s cooldown for this effect to be triggered again
 
-### You can't activate if you are wearing armor heavier than iron armor
+### You can't activate if you are wearing armor heavier than iron armor (Will be removed in the next version)
 ### You have to have at least 3 bars of hunger to use this skill
 
 ## Aesthetic Effects
@@ -119,34 +119,35 @@ ID: ["thorigins:lightning_fox/thelectric_beam"]\
 **Cooldown**: 4s
 
 ## Core Effects
-Press Primary Skill Key to shoot out a laser, with distance 30 blocks:
+Press Primary Skill Key to shoot out a laser, max distance 30 blocks:
 * If hit an entity:
->1. Deal 1 damage (Type: foxie_zap) to the entity
->2. Set the entity on fire for 5s
->3. Give the entity Glow effect for 2s
->4. After 4 ticks, for all non-item entities within 5 blocks:
->>1. Deal 1 damage (Type: foxie_zap) to the entity
->>2. Give the entities Glow effect for 2s
->>3. After 4 ticks, for all non-item entities within 4 blocks:
+>1. Deal 2 damage (Type: foxie_zap) to the entity
+>2. Give the entity Glow effect for 1s
+>3. After 4 ticks, for all non-item entities within 5 blocks:
+>>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>2. Give the entities Glow effect for 1s
+>>3. After 6 ticks, for all non-item entities within 4 blocks:
 >>>1. Deal 1 damage (Type: foxie_zap) to the entity
->>>2. Give the entities Glow effect for 2s
->>>3. After 4 ticks, for all non-item entities within 3 blocks:
+>>>2. Give the entities Glow effect for 1s
+>>>3. After 8 ticks, for all non-item entities within 3 blocks:
 >>>>1. Deal 1 damage (Type: foxie_zap) to the entity
->>>>2. Give the entities Glow effect for 2s
+>>>>2. Give the entities Glow effect for 1s
 
 * If hit a block:
-For all non-item entities 3 blocks within the hit block:
+For all non-item entities 4 blocks within the hit block:
 >1. Deal 1 damage (Type: foxie_zap) to the entity
->2. Give the entity Glow effect for 2s
->3. After 3 ticks, for all non-item entities within 4 blocks:
->>1. Deal 1 damage (Type: foxie_zap) to the entity
->>2. Give the entities Glow effect for 2s
->>3. After 4 ticks, for all non-item entities within 4 blocks:
+>2. Give the entity Glow effect for 1s
+>3. After 4 ticks, for all non-item entities within 5 blocks:
+>>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>2. Give the entities Glow effect for 1s
+>>3. After 6 ticks, for all non-item entities within 5 blocks:
 >>>1. Deal 1 damage (Type: foxie_zap) to the entity
->>>2. Give the entities Glow effect for 2s
->>>3. After 6 ticks, for all non-item entities within 3 blocks:
+>>>2. Give the entities Glow effect for 1s
+>>>3. After 8 ticks, for all non-item entities within 5 blocks:
 >>>>1. Deal 1 damage (Type: foxie_zap) to the entity
->>>>2. Give the entities Glow effect for 2s
+>>>>2. Give the entities Glow effect for 1s
+
+## There is a limit of 5 entities the damage can spread to
 
 ## Aesthetic Effects
 When shooting the beam:
@@ -160,7 +161,7 @@ If hit an entity:
 
 ## Trivia
 1. The pass-by damages (For those triggered because of the first entity), the damage source is the passer.\ If you hit a zombie, and there is a skeleton beside the zombie. The skeleton will think it was zombie who hit them and aggro at the zombie
-2. If damage a creeper, the creeper will become charged
+2. If it damages a creeper, the creeper will become charged
 3. The pass-by damage also includes the passer, so the direct-hit entity will receive damage 4 times
 
 ---
@@ -169,7 +170,7 @@ If hit an entity:
 
 ID: ["thorigins:lightning_fox/thrailgun"]\
 **Key**: Use (Default Right Click) and Attack (Default Left Click)\
-**Cooldown**: 20s\
+**Cooldown**: 15s\
 **Activation**: Hold an iron_nugget, Right Click, and Left Click **EXACTLY between 15-18 ticks** after the right click\
 There will be a blue screen overlay to tell you the proper time to shoot
 
