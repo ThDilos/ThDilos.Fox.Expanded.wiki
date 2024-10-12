@@ -1,21 +1,61 @@
+# Agility++
+
+See [[Agility++](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/General-Skills#agility)]
+
+---
+
 # Foxiality++
 
 ID: ["thorigins:ninetails/thfoxiality3"]
 
 ## Core Effects
-In comparison with the [Passive Skill [Foxiality]](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#foxiality) of the default fox:
-Night Vision Strength doubled (0.5 -> 1)
+### From Base Fox's [[Foxiality](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#foxiality)]:
+1. Night Vision Strength doubled (0.5 -> 1)
+2. Wolves and Polar Bears no longer deal 200% damage to you
 
 Other effects are unchanged
 
 ---
 
+# Fluffy*
+
+ID: ["thorigins:ninetails/thfluffy5"]
+
+## Core Effects:
+All effects from Base Fox's [[Fluffy](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#fluffy)]
+
+### Cursed Fur
+Every 5 ticks, in a 0.8 block range, grant the mob in range [Fear] effect:\
+It's the same as the Fear effect from Passive Skill [Timidity], for the next 5s, affected mob will:
+1. Shaking
+2. Receive Weakness 1 and Speed 1
+
+---
+
+# Smol
+
+Same as Base Fox's [[Smol](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#smol)]
+
+---
+
+# Unique Taste
+
+Same as Base Fox's [[Unique Taste](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#unique-taste)]
+
+---
+
+# Fast-Paced
+
+Same as Base Fox's [[Fast-Paced](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#fast-paced)]
+
+---
+
 # Timidity++
 
-ID: ["thorigins:kitsune/thshy2"]
+See [[Timidity++](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/General-Skills#timidity)]
 
-## Core Effects
-In comparison with the [Passive Skill [Timidity]](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Passive-Skills#timidity) of the default fox:
-No longer fear wolves and polar bears nearby
+---
 
-Other effects are unchanged
+# Weak++
+
+See [[Weak++](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/General-Skills#weak)]
