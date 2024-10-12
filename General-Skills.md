@@ -18,7 +18,7 @@ Other effects remain unchanged
 
 ---
 
-# Weak++ (Not for Default Fox)
+# Weak++
 
 ID: ["thorigins:thweak2"]
 From Basic Fox's [Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak):
