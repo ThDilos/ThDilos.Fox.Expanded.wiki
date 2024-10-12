@@ -6,9 +6,9 @@ ID: ["thorigins:kitsune/thchoice"]\
 ## Core Effects
 Press [Secondary Skill Key] to choose which Active Skill to activate\
 > Pounce++ (Default 0)\
-> Yūrei Form (1)\
+> Ascension (1)\
 > Tail Pouch (2)\
-> Life Manipulation (3)
+> Spiritual Grace (3)
 
 ---
 
@@ -31,17 +31,17 @@ Kitsune's Pounce++ / Hunt++ is more focused on mobility and information gatherin
 
 ---
 
-# Yūrei Form
+# Ascension
 
 ID: ["thorigins:kitsune/thphasing"]\
 **Key**: Primary Skill Key (Default G)
 
 ## Core Effects
-Press [Primary Skill Key] to toggle into this form, consuming 1 soul every 2 ticks:
+Press [Primary Skill Key] to toggle into this form, consuming 20 soul every second:
 1. Phasing
 2. Walk on Air
 3. Can climb on air
-4. Press Shift to sink down
+4. Hold Shift to sink down
 5. Cannot melee hit, constant weakness 100
 6. Cannot use bow / crossbow / trident
 7. Reduce all incoming damage by 50%
@@ -58,7 +58,7 @@ Open up a 9-slots inventory that keeps items upon death
 
 ---
 
-# Life Manipulation
+# Spiritual Grace
 
 ID: ["thorigins:kitsune/thheal"]\
 **Key**: Primary Skill Key (Default G) + Sneak (Default Shift) + Use (Default Right-Click)
@@ -70,25 +70,31 @@ Souls will regenerate itself if no skill is used for 5s
 ### Healing Circle
 Press [Primary Skill Key] to toggle On/Off, when activated:
 1. You start glowing
-2. Every 0.5s:
->1. Consume 1% energy
->2. Give all mobs except yourself in 10 blocks radius Regeneration 1
->3. Deal 3 magic damage to all undead mobs within 10 blocks
+2. Every 12 ticks:
+>1. Consume souls
+>2. Heal all mobs except yourself and undead mobs in 10 blocks radius
+>3. Deal 2 magic damage to all undead mobs within 10 blocks
 
-### Morality Booster
+### Vitality Booster
 Press [Primary Skill Key] While crouching to:
-1. Consume 10% energy
-2. Give all mobs except yourself in 10 blocks radius:
+1. Consume souls
+2. Give all mobs except yourself and undead mobs in 5 blocks radius:
 >1. Strength 1 30s
 >2. Resistance 1 30s
 >3. Speed 1 30s
 >4. Luck 1 30s
+3. Give Wither 1 30s to undead mobs in 5 blocks radius
+4. Bonemeal all blocks in 5 blocks radius (Not available <1.19.4)
 
 ### Boop Heal
 Aim at a mob and press [Use] with empty hand to:
-1. Consume 5% energy
-2. Heal the mob 2 hearts
-3. Heal yourself 1 heart
+1. Consume souls
+2. Heal the mob 4 health
+3. Heal yourself 1 health
+4. If the mob is an undead mob:
+>Deal 3 damages instead
+5. If the mob is tamable and it's not angry:
+>33% chance to tame it
 
 ---
 
@@ -101,6 +107,8 @@ ID: ["thorigins:kitsune/thhunt2"]\
 
 ## Core Effects
 In comparison with the [Active Skill [Hunt]](https://github.com/ThDilos/Realistic-Fox-Origin/wiki/Active-Skills#Hunt) of the default fox:\
-The mob detection glowing range is double (50 - 100)
+1. Prepare Phase duration is halved
+2. The mob detection glowing range is double (50 - 100)
+3. Falling >2 blocks or use Pounce will no longer reset prepare stage
 
 Other effects are unchanged
