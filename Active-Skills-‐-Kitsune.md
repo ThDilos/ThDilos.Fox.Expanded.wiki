@@ -98,6 +98,11 @@ Aim at a mob and press [Use] with empty hand to:
 
 ---
 
+# Foxify
+Same as Base Fox's [[Foxify](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Active-Skills#foxify)]
+
+---
+
 # Hunt++
 
 ID: ["thorigins:kitsune/thhunt2"]\
