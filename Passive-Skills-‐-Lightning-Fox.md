@@ -3,11 +3,11 @@
 ID: ["thorigins:lightning_fox/thlightning_combat"]
 
 ## Core Effects
-**Attached Lightning**
+### Attached Lightning
 If you hit a mob with empty hand, 99% chance to deal 1 foxie_zap damage after 5 ticks\
 And another 1% chance to summon a lightning bolt on the target
 
-**Lightning Thorn**
+### Lightning Thorn
 If you are equipping iron armor, or not having armors,\
 when you are hit:
 > 30% chance to deal 2 foxie_zap damage to target
@@ -15,12 +15,12 @@ when you are hit:
 > 8% chance to drop the target's mainhand item
 > Remaining chance that nothing will happen
 
-**Static Shield**
+### Static Shield
 By remaining crouching:
 1. Reduce Projectile damage to you by 25%
 2. Reduce Melee damage to you by 20%
 
-**Recharge**
+### Recharge
 Whenever you used your Active Skills, or struck by lightning\
 You receive Strength and Speed 1 for 5s
 
@@ -58,7 +58,7 @@ ID: ["thorigins:lightning_fox/thfluffy3"]
 ## Core Effects:
 All effects from Base Fox's [[Fluffy](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#fluffy)]
 
-**Spikey Floof**
+### Spikey Floof
 If there is a mob is <= 0.5 block close to you, for every 2 ticks:
 1. If Either you or the mob moved:
 > 20% chance to deal 1 cactus damage to the mob
