@@ -21,7 +21,8 @@ Other effects remain unchanged
 # Weak++
 
 ID: ["thorigins:thweak2"]
-From Basic Fox's [Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak):
+
+From Basic Fox's [Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak):\
 Removed Heavy Armor Restrictions
 
 Other effects remain unchanged
