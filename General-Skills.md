@@ -61,7 +61,7 @@ You can mannually change the locking state for a player by using /resource comma
 > Kitsune: thorigins:thtransform_lock_kitsune
 > Ninetails: thorigins:thtransform_lock_ninetails
 3. Tracking the values of Temperature and Souls for fire fox and ninetails. So they won't be resetted upon transformation.
-4. Granting the thkarma power
+4. Granting the thkarma power if not have
 5. Determine whether a certain player can transform, by using command
 /resource set [Player] thorigins:thtransform_transformable [ 0 = Disabled /1 = Enabled ]
 
@@ -83,6 +83,7 @@ ID: ["thorigins:thkarma"]
 > 7. Every time the player dies -> Karma reset to 0
 3. Provide the locking of further unlocking once either Kitsune or Ninetails has being unlocked. Can be changed by using /resource command:
 > Resource Location: thorigins:thkarma_unlockable [ 0 = No unlocking / 1 = unlocking allowed ]
+4. By holding a **Dragon Egg**, and check **Karmic Alignment** (Sneak + [LoadToolbarActivator] (Default X)), to unlock the Karma path if it's locked
 
 ---
 
@@ -95,4 +96,4 @@ This skill exists uniquely for all foxes. Each serve the same purpose:
 1. Set the default origin layer to "Element Fox"
 2. Granting the hidden Skills if don't have
 3. If the evolution is not unlocked, unlock it automatically
-4. Adjust the Foxify's effects
+4. Adjust the Foxify's effects according to each foxes' abilities
