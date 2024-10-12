@@ -18,10 +18,23 @@ Other effects remain unchanged
 
 ---
 
+# Timidity++
+
+ID: ["thorigins:thshy2"]
+
+## Core Effects
+From Basic Fox's [Timidity](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#timidity):\
+No longer fear Wolf and Polar Bear
+
+Other effects remain unchanged
+
+---
+
 # Weak++
 
 ID: ["thorigins:thweak2"]
 
+## Core Effects
 From Basic Fox's [Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak):\
 Removed Heavy Armor Restrictions
 
