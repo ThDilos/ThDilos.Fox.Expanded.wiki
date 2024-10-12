@@ -8,7 +8,7 @@ Press [Secondary Skill Key] to choose which Active Skill to activate\
 > Pounce++ (Default 0)\
 > Wraith Form (1)\
 > Tail Pouch (2)\
-> Soul Power (3)
+> Soul Dominion (3)
 
 ---
 
@@ -24,13 +24,13 @@ In comparison with the [Active Skill [Pounce]](https://github.com/ThDilos/Realis
 3. Cooldown reduced (1.5s -> 1.0s)
 4. Pounce damage bonus increased (Base 0.5 -> 0.6)
 5. Magnetoreception-Enhanced Pounce Damage Bonus Increased (Base *2)
-6. Combo will reset main pounce instead of second pounce
+6. Killing Streak effect will reset main pounce instead of second pounce
 
 Other effects are unchanged
 
 ---
 
-# Wraith Form
+# Abyssion
 
 ID: ["thorigins:ninetails/thphasing"]\
 **Key**: Primary Skill Key (Default G)
@@ -44,10 +44,10 @@ Press [Primary Skill Key] to toggle into this form:
 5. Cannot melee hit, constant weakness 100
 6. Cannot use bow / crossbow / trident
 7. Reduce all incoming damage by 25%
-8. Drain 1 Soul every 2 ticks
+8. Drain 10 Soul every second
 
 ## Trivia
-In this form, you are about 1/2 faster than Kitsune's [Yūrei Form]
+In this form, you are faster than Kitsune's [Ascension]
 
 ---
 
@@ -61,7 +61,7 @@ Open up a 9-slots inventory that keeps items upon death
 
 ---
 
-# Soul Power
+# Soul Dominion
 
 ID: ["thorigins:ninetails/thsoul_power"]\
 **Key**: Primary Skill Key (Default G) + Sneak (Default Shift) + Use (Default Right-Click)
@@ -70,36 +70,35 @@ ID: ["thorigins:ninetails/thsoul_power"]\
 
 ### Soul Beam
 Press [Primary Skill Key] to shoot a beam, distance 15 blocks:
-1. Drain 100 soul (Out of Maximum of 1000)
+1. Drain 200 soul (Out of Maximum of 1000)
 2. If hit a mob:
->1. Deal 8 damage (Type: Magic), unblockable, bypasses_armor
->2. Apply effects to the mob:
->>1. Weakness 1 for 10s
->>2. Add [Curse]
+>1. Deal 4 damage (Type: Magic)
+>2. Apply [Curse] to the mob:
 
 [Curse] Effect:
-1. For the next 10s, damage receives from Ninetails Origin is increased by 25%
+1. Apply Unluck 3 and Wither 1 for 10s
 2. If hit by a Ninetails Origin player:
->1. Gain Slowness 1 & Weakness 1 for 3s
->2. The Ninetails Origin player gain 10 soul
+>1. The damage is increased by 25%
+>2. Gain Slowness 1 & Weakness 1 for 3s
+>3. The Ninetails Origin player gain 25 soul
 
 ### Soul Enhancement
 Press [Primary Skill Key] while crouching to:
-1. Drains 100 soul
+1. Drains 750 soul
 2. Apply effects to yourself:
 >1. Strength 1 for 60s
 >2. Speed 1 for 60s
 >3. Resistance 1 for 60s
 >4. Haste 1 for 60s
->5. Luck 2 for 60s
+>5. Luck 1 for 60s
 
-### Soul Grabbing
+### Soul Stealing
 Aim at a mob within 2 blocks and press [Use] with empty hand, while crouching and not moving to:
-1. Gain 50 souls
-2. Deal 4 damage (Type: Magic), unblockable, bypasses_armor, to the mob
+1. Gain 100 souls
+2. Deal 4 damage (Type: Magic) to the mob
 3. Apply Effect: Wither 1 for 5s
 
-### Soul Converting
+### Soul Fracking
 Hold Empty Bottles, hold [Use]:
 1. Convert the empty bottle into experience bottle
 2. Consume 50 souls
