@@ -193,3 +193,8 @@ If unsuccessful trigger (Missed the timing):
 Return the iron_nugget
 
 ---
+
+# Foxify
+Same as Base Fox's [[Foxify](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Active-Skills#foxify)]
+
+---
