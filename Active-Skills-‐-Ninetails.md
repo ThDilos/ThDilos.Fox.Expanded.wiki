@@ -112,6 +112,11 @@ Hold Empty Bottles, hold [Use]:
 
 ---
 
+# Foxify
+Same as Base Fox's [[Foxify](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Active-Skills#foxify)]
+
+---
+
 # Hunt++
 
 ID: ["thorigins:ninetails/thhunt3"]\
