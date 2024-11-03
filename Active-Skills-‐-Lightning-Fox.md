@@ -148,6 +148,8 @@ For all non-item entities 4 blocks within the hit block:
 >>>>2. Give the entities Glow effect for 1s
 
 ## There is a limit of 5 entities the damage can spread to
+> Since the foxie_zap Damage Type IGNORE Invincible Frame,
+> without the limit, you can oneshot anything if there is enough entities nearby... (Damage grows exponentially)
 
 ## Aesthetic Effects
 When shooting the beam:
