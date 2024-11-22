@@ -11,7 +11,8 @@ ID: ["thorigins:ninetails/thfoxiality3"]
 ## Core Effects
 ### From Base Fox's [[Foxiality](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#foxiality)]:
 1. Night Vision Strength doubled (0.5 -> 1)
-2. Wolves and Polar Bears no longer deal 200% damage to you
+2. Predator's EXTRA STRIKE will no longer apply negative effects on you
+3. Predator's EXTRA STRIKE's base damage reduced by 1 (3 -> 2)
 
 Other effects are unchanged
 
