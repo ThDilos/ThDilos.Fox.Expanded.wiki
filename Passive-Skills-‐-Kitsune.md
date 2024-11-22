@@ -25,9 +25,9 @@ ID: ["thorigins:kitsune/thfluffy4"]
 All effects from Base Fox's [[Fluffy](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#fluffy)]
 
 ### Blessed Fur
-Every 3 ticks, in a 0.8 block range:
+Every 10 ticks, in a 0.8 block range:
 1. For undead mobs, deal 1 magic damage
-2. For non-undead mobs, apply luck 5 and regeneration 5
+2. For non-undead mobs, apply luck 5 and regeneration 2
 3. For non-undead mobs, remove Poison, Wither, Unluck, Bad Omen, and Ninetails' Curse and Fear effects
 
 ---
