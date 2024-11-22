@@ -81,7 +81,7 @@ ID: ["thorigins:lightning_fox/thbecome_lightning"]\
 ## Core Effects
 When activated (Toggled):
 1. Every tick drains 0.1 foodpoint
-2. Base Exhausion * 20
+2. Base Exhausion * 15
 3. Incoming Damage received increases by 100%
 4. When touching water, receive 2 damage. Can be delayed by wearing water protection armors
 5. Being able to swim and climb in air
@@ -95,7 +95,6 @@ When activated (Toggled):
 >>* Deal 1 damage (Type: Lightning_bolt) to them
 >>* There is a 1s cooldown for this effect to be triggered again
 
-### You can't activate if you are wearing armor heavier than iron armor (Will be removed in the next version)
 ### You have to have at least 3 bars of hunger to use this skill
 
 ## Aesthetic Effects
