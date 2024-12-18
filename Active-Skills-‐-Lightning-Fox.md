@@ -27,13 +27,13 @@ When at [Charge Level 1]:
 >* Give yourself effects "blindness" and "slowness" for 1s
 >* Remove all lightning in 20 blocks radius
 >* Remove fire in 15 blocks radius
->* Deal **10** damage (Type: Foxie_zap) to all non-item entities within 10 blocks
+>* Deal **5** damage (Type: Foxie_zap) to all non-item entities within 10 blocks
 
 When at [Charge Level 2]:
 1. All entities within 20 blocks glow red
 2. Every 5 ticks, deal 1 damage (Type: Foxie_zap) to all non-item entities within 2 blocks 
 3. Every 5 ticks, apply slowness 2 for 2s to all non-item entities within 20 blocks
-3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 2 damage (Type: Foxie_zap) to attacker
+3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 1 damage (Type: Foxie_zap) to attacker
 4. When you are hit by projectile, reset [Charge Level] and trigger cooldown
 5. Press [Primary Skill Key] to:
 >* Summon Lightning_bolt in 20 blocks radius
@@ -42,13 +42,13 @@ When at [Charge Level 2]:
 >* Give yourself effects "blindness" and "slowness" for 1s
 >* Remove all lightning in 30 blocks radius
 >* Remove fire in 25 blocks radius
->* Deal **20** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
+>* Deal **10** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
 
 When at [Charge Level 3]:
 1. All entities within 20 blocks glow red
 2. Every 5 ticks, deal 1 damage (Type: Foxie_zap) to all non-item entities within 2 blocks 
 3. Every 5 ticks, apply slowness 2 for 2s to all non-item entities within 20 blocks
-3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 3 damage (Type: Foxie_zap) to attacker
+3. When you are hit by melee, reset [Charge Level] and trigger cooldown, deal 1 damage (Type: Foxie_zap) to attacker
 4. When you are hit by projectile, reset [Charge Level] and trigger cooldown
 5. Press [Primary Skill Key] to:
 >* Summon Lightning_bolt in 20 blocks radius
@@ -57,7 +57,7 @@ When at [Charge Level 3]:
 >* Give yourself effects "blindness" and "slowness" for 1s
 >* Remove all lightning in 20 blocks radius
 >* Remove fire in 25 blocks radius
->* Deal **30** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
+>* Deal **20** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
 
 ## Aesthetic Effects
 ### During any [Charge Level]:
@@ -115,15 +115,15 @@ The "see all mobs within 50 blocks" is the almost exactly the same with the basi
 
 ID: ["thorigins:lightning_fox/thelectric_beam"]\
 **Key**: Primary Skill Key (Default G)\
-**Cooldown**: 4s
+**Cooldown**: 10s
 
 ## Core Effects
 Press Primary Skill Key to shoot out a laser, max distance 30 blocks:
 * If hit an entity:
->1. Deal 2 damage (Type: foxie_zap) to the entity
+>1. Deal 1 damage (Type: foxie_zap) to the entity
 >2. Give the entity Glow effect for 1s
 >3. After 4 ticks, for all non-item entities within 5 blocks:
->>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>1. Deal 1 damage (Type: foxie_zap) to the entity
 >>2. Give the entities Glow effect for 1s
 >>3. After 6 ticks, for all non-item entities within 4 blocks:
 >>>1. Deal 1 damage (Type: foxie_zap) to the entity
@@ -137,7 +137,7 @@ For all non-item entities 4 blocks within the hit block:
 >1. Deal 1 damage (Type: foxie_zap) to the entity
 >2. Give the entity Glow effect for 1s
 >3. After 4 ticks, for all non-item entities within 5 blocks:
->>1. Deal 2 damage (Type: foxie_zap) to the entity
+>>1. Deal 1 damage (Type: foxie_zap) to the entity
 >>2. Give the entities Glow effect for 1s
 >>3. After 6 ticks, for all non-item entities within 5 blocks:
 >>>1. Deal 1 damage (Type: foxie_zap) to the entity
@@ -171,7 +171,7 @@ If hit an entity:
 
 ID: ["thorigins:lightning_fox/thrailgun"]\
 **Key**: Use (Default Right Click) and Attack (Default Left Click)\
-**Cooldown**: 15s\
+**Cooldown**: 30s\
 **Activation**: Hold an iron_nugget, Right Click, and Left Click **EXACTLY between 15-18 ticks** after the right click\
 There will be a blue screen overlay to tell you the proper time to shoot
 
