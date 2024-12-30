@@ -46,6 +46,10 @@ Press [Primary Skill Key] to toggle into this form:
 7. Reduce all incoming damage by 25%
 8. Drain 10 Soul every second
 
+## Restrictions
+1. If you wear heavy armors (> iron armors), you cannot float.
+2. If you wear anything (including Elytra), you cannot phase through blocks
+
 ## Trivia
 In this form, you are faster than Kitsune's [Ascension]
 
@@ -86,11 +90,11 @@ Press [Primary Skill Key] to shoot a beam, distance 15 blocks:
 Press [Primary Skill Key] while crouching to:
 1. Drains 750 soul
 2. Apply effects to yourself:
->1. Strength 1 for 60s
->2. Speed 1 for 60s
->3. Resistance 1 for 60s
->4. Haste 1 for 60s
->5. Luck 1 for 60s
+>1. Strength 1 for 30s
+>2. Speed 1 for 30s
+>3. Resistance 1 for 30s
+>4. Haste 1 for 30s
+>5. Luck 1 for 30s
 
 ### Soul Stealing
 Aim at a mob within 2 blocks and press [Use] with empty hand, while crouching and not moving to:
