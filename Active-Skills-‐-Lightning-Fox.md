@@ -95,7 +95,9 @@ When activated (Toggled):
 >>* Deal 1 damage (Type: Lightning_bolt) to them
 >>* There is a 1s cooldown for this effect to be triggered again
 
-### You have to have at least 3 bars of hunger to use this skill
+## Restrictions
+1. If you wear anything (including Elytra), you cannot use this skill
+2. You have to have at least 3 bars of hunger to use this skill
 
 ## Aesthetic Effects
 ### When activated (Toggled)
