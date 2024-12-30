@@ -37,7 +37,7 @@ ID: ["thorigins:kitsune/thphasing"]\
 **Key**: Primary Skill Key (Default G)
 
 ## Core Effects
-Press [Primary Skill Key] to toggle into this form, consuming 20 soul every second:
+Press [Primary Skill Key] to toggle into this form, consuming 40 soul every second:
 1. Phasing
 2. Walk on Air
 3. Can climb on air
@@ -45,6 +45,10 @@ Press [Primary Skill Key] to toggle into this form, consuming 20 soul every seco
 5. Cannot melee hit, constant weakness 100
 6. Cannot use bow / crossbow / trident
 7. Reduce all incoming damage by 50%
+
+## Restrictions
+1. If you wear heavy armors (> iron armors), you cannot float.
+2. If you wear anything (including Elytra), you cannot phase through blocks
 
 ---
 
