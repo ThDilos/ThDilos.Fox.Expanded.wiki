@@ -4,7 +4,7 @@ ID: ["thorigins:ninetails/thchoice"]\
 **Key**: Secondary Skill Key (Default not bounded)
 
 ## Core Effects
-Press [Secondary Skill Key] to choose which Active Skill to activate\
+Press [Secondary Skill Key] to choose which Active Skill to activate
 > Pounce++ (Default 0)\
 > Wraith Form (1)\
 > Tail Pouch (2)\
