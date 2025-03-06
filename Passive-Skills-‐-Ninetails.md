@@ -14,7 +14,8 @@ ID: ["thorigins:ninetails/thfoxiality3"]
 2. Predator's EXTRA STRIKE will no longer apply negative effects on you
 3. Predator's EXTRA STRIKE's base damage reduced by 1 (3 -> 2)
 4. Classified as Undead Entity (Smite / Reversed Healing etc.)
-5. Take 200% Damage and receive knockback / Negative Effects when hit by a Smite V Wooden Sword
+5. Take 25% Less damage from Undead Entities
+6. Take 200% Damage and receive knockback / Negative Effects when hit by a Smite V Wooden Sword
 
 Other effects are unchanged
 
