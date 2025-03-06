@@ -13,6 +13,8 @@ ID: ["thorigins:ninetails/thfoxiality3"]
 1. Night Vision Strength doubled (0.5 -> 1)
 2. Predator's EXTRA STRIKE will no longer apply negative effects on you
 3. Predator's EXTRA STRIKE's base damage reduced by 1 (3 -> 2)
+4. Classified as Undead Entity (Smite / Reversed Healing etc.)
+5. Take 200% Damage and receive knockback / Negative Effects when hit by a Smite V Wooden Sword
 
 Other effects are unchanged
 
