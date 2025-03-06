@@ -12,6 +12,8 @@ When activated, charge up a 5s timer. When Timer:
 3. At 3.33s, enter [Charge Level 2]
 4. At 5s(Full), enter [Charge Level 3]
 
+If you activate the charge in Water, you'll take water damage
+
 ### Whenever you moved, reset [Charge Level]
 
 When at [Charge Level 1]:
