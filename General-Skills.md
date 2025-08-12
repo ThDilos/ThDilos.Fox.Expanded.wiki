@@ -80,9 +80,9 @@ ID: ["thorigins:thkarma"]
 > 4. Every other mob killed -> Karma - 0.5%
 > 5. Every Tamed mob (Pets) killed -> Karma - 10%
 > 6. Every golden food ate -> Karma + 5%
-> 7. Every mob Tamed -> Karma + 10%
+> 7. Every mob Tamed -> Karma + 10% [Not working on Forge Side]
 > 8. Every mob Fed -> Karma + 0.5% [Not working on Forge Side]
-> 9. Every time the player dies -> Karma reset to 0 [Not working on Forge Side]
+> 9. Every time the player dies -> Karma reset to 0 
 3. Provide the locking of further unlocking once either Kitsune or Ninetails has being unlocked. Can be changed by using /resource command:
 > Resource Location: thorigins:thkarma_unlockable [ 0 = No unlocking / 1 = unlocking allowed ]
 4. By holding a **Dragon Egg**, and check **Karmic Alignment** (Sneak + [LoadToolbarActivator] (Default X)), to unlock the Karma path if it's locked
