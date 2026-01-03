@@ -29,7 +29,7 @@ When at [Charge Level 1]:
 >* Give yourself effects "blindness" and "slowness" for 1s
 >* Remove all lightning in 20 blocks radius
 >* Remove fire in 15 blocks radius
->* Deal **5** damage (Type: Foxie_zap) to all non-item entities within 10 blocks
+>* Deal **10** damage (Type: Foxie_zap) to all non-item entities within 10 blocks
 
 When at [Charge Level 2]:
 1. All entities within 20 blocks glow red
@@ -44,7 +44,7 @@ When at [Charge Level 2]:
 >* Give yourself effects "blindness" and "slowness" for 1s
 >* Remove all lightning in 30 blocks radius
 >* Remove fire in 25 blocks radius
->* Deal **10** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
+>* Deal **20** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
 
 When at [Charge Level 3]:
 1. All entities within 20 blocks glow red
@@ -59,7 +59,7 @@ When at [Charge Level 3]:
 >* Give yourself effects "blindness" and "slowness" for 1s
 >* Remove all lightning in 20 blocks radius
 >* Remove fire in 25 blocks radius
->* Deal **20** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
+>* Deal **30** damage (Type: Foxie_zap) to all non-item entities within 20 blocks
 
 ## Aesthetic Effects
 ### During any [Charge Level]:
@@ -190,7 +190,7 @@ If Successful Triggered (Timing is right / Activate successfully):
 5. Along the laser: summon instant-exploding creepers every step, with Explosion Radius = 1.5
 6. If hit blocks: Spawn 1 Instant-Exploding TNT in the target block
 7. If hit entity:
->1. Deal 30 Damage (Type: FlyintoWall)
+>1. Deal 40 Damage (Type: FlyintoWall)
 >2. Summon an instant-exploding creeper, with Explosion Radius = 2
 >3. Knock back the entity
 
