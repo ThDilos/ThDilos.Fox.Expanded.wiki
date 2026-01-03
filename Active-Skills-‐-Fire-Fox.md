@@ -38,7 +38,7 @@ You can't move or jump when warming up
 
 ### Big Laser
 1. After warming up, charging up a 5s timer
-2. When charged up, will pop up a message to tell you to shoot, with [Secondary Skill Key]
+2. When charged up, press [Attack] to fire
 3. When fired, shoot out a beam, distance 150 blocks, pass through entities:
 >1. Deal 15 damage to all mobs in 4 blocks range of its traveling path (Not available below 1.19.4)
 >2. Create fire on all blocks on its traveling path
@@ -60,6 +60,11 @@ ID: ["thorigins:fire_fox/ththrust"]\
 
 ## Core Effects
 ### Materialise a pair of flame wings, allowing the player to glide as if equipping an elytra, press shift to cancel flight
+
+### When on ground, sneak, look up and **press** space to
+1. Thrust upwards
+2. Consume abit temperature
+3. Trigger the same cooldown as belows
 
 ### When flying, **press** space to 
 1. Thrust forward
