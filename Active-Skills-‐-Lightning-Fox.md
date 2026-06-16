@@ -2,7 +2,7 @@
 
 ID: ["thorigins:lightning_fox/thdischarge"]\
 **Key**: Primary Skill Key (Default G) + Sneaking (Default Shift)\
-**Cooldown**: 10s\
+**Cooldown**: 30s\
 **Activation**: Double Tap [Sneaking Key] and Hold it at the second time. Press [Primary Skill Key] to release.
 
 ## Core Effects
@@ -78,12 +78,12 @@ You Start Shaking, and Glowing
 
 ID: ["thorigins:lightning_fox/thbecome_lightning"]\
 **Key**: Secondary Skill Key (Default not bounded)\
-**Cooldown**: 1s
+**Cooldown**: 10s
 
 ## Core Effects
 When activated (Toggled):
 1. Every tick drains 0.1 foodpoint
-2. Base Exhausion * 15
+2. Base Exhausion increased to 1500%
 3. Incoming Damage received increases by 100%
 4. When touching water, receive 2 damage. Can be delayed by wearing water protection armors
 5. Being able to swim and climb in air
@@ -94,7 +94,7 @@ When activated (Toggled):
 >1. Put out fire in 3 blocks radius every tick
 >2. Check for mobs within 2 blocks radius, if there is:
 >>* Summon Lightning_bolt on them
->>* Deal 1 damage (Type: Lightning_bolt) to them
+>>* Deal 2 damage (Type: Lightning_bolt) to them
 >>* There is a 1s cooldown for this effect to be triggered again
 
 ## Restrictions
@@ -124,31 +124,28 @@ ID: ["thorigins:lightning_fox/thelectric_beam"]\
 ## Core Effects
 Press Primary Skill Key to shoot out a laser, max distance 30 blocks:
 * If hit an entity:
->1. Deal 1 damage (Type: foxie_zap) to the entity
+>1. Deal 2 damage (Type: foxie_zap) to the entity
 >2. Give the entity Glow effect for 1s
 >3. After 4 ticks, for all non-item entities within 5 blocks:
->>1. Deal 1 damage (Type: foxie_zap) to the entity
+>>1. Deal 2 damage (Type: foxie_zap) to the entity
 >>2. Give the entities Glow effect for 1s
 >>3. After 6 ticks, for all non-item entities within 4 blocks:
->>>1. Deal 1 damage (Type: foxie_zap) to the entity
+>>>1. Deal 2 damage (Type: foxie_zap) to the entity
 >>>2. Give the entities Glow effect for 1s
 >>>3. After 8 ticks, for all non-item entities within 3 blocks:
->>>>1. Deal 1 damage (Type: foxie_zap) to the entity
+>>>>1. Deal 2 damage (Type: foxie_zap) to the entity
 >>>>2. Give the entities Glow effect for 1s
 
 * If hit a block:
 For all non-item entities 4 blocks within the hit block:
->1. Deal 1 damage (Type: foxie_zap) to the entity
+>1. Deal 2 damage (Type: foxie_zap) to the entity
 >2. Give the entity Glow effect for 1s
 >3. After 4 ticks, for all non-item entities within 5 blocks:
->>1. Deal 1 damage (Type: foxie_zap) to the entity
+>>1. Deal 2 damage (Type: foxie_zap) to the entity
 >>2. Give the entities Glow effect for 1s
 >>3. After 6 ticks, for all non-item entities within 5 blocks:
->>>1. Deal 1 damage (Type: foxie_zap) to the entity
+>>>1. Deal 2 damage (Type: foxie_zap) to the entity
 >>>2. Give the entities Glow effect for 1s
->>>3. After 8 ticks, for all non-item entities within 5 blocks:
->>>>1. Deal 1 damage (Type: foxie_zap) to the entity
->>>>2. Give the entities Glow effect for 1s
 
 ## There is a limit of 5 entities the damage can spread to
 > Since the foxie_zap Damage Type IGNORE Invincible Frame,
@@ -175,7 +172,7 @@ If hit an entity:
 
 ID: ["thorigins:lightning_fox/thrailgun"]\
 **Key**: Use (Default Right Click) and Attack (Default Left Click)\
-**Cooldown**: 30s\
+**Cooldown**: 1m\
 **Activation**: Hold an iron_nugget, Right Click, and Left Click **EXACTLY between 15-18 ticks** after the right click\
 There will be a blue screen overlay to tell you the proper time to shoot
 
