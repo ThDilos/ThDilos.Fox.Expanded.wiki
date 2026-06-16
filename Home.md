@@ -33,6 +33,16 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >2. [Internal Heat](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Passive-Skills-%E2%80%90-Fire-Fox#internal-heat)
 >3. [Fluffy*](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Passive-Skills-%E2%80%90-Fire-Fox#fluffy)
 
+### Ice Fox
+* Active Skills
+>1. [Ice Shard](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Active-Skills-%E2%80%90-Ice-Fox#ice-shard)
+>2. [Blizzard](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Active-Skills-%E2%80%90-Ice-Fox#blizzard)
+>3. [Ice Shield](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Active-Skills-%E2%80%90-Ice-Fox#ice-shield)
+* Passive Skills [TODO]
+>1. [Aurora]()
+>2. [Cold Body]()
+>3. [Fluffy*]()
+
 ###  Kitsune
 * Active Skills
 >1. [Power Array](https://github.com/ThDilos/UThDilos.Fox.Expanded/wiki/Active-Skills-%E2%80%90-Kitsune#power-array)
