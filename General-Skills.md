@@ -58,6 +58,7 @@ ID: ["thorigins:thtransform"]
 You can mannually change the locking state for a player by using /resource command. Here are the resource locations:
 > Lightning Fox: thorigins:thtransform_lock_lightning\
 > Fire Fox: thorigins:thtransform_lock_fire\
+> Ice Fox: thorigins:thtransform_lock_ice\
 > Kitsune: thorigins:thtransform_lock_kitsune\
 > Ninetails: thorigins:thtransform_lock_ninetails
 3. Tracking the values of Temperature and Souls for fire fox and ninetails. So they won't be resetted upon transformation.
