@@ -12,7 +12,7 @@ ID: ["thorigins:fire_fox/thfire_aspect"]
 7. When on fire, or on magma_block, movement speed increase by 0.05%
 8. Hitting mob with empty hand will set them on fire for 3s
 9. When melee hit, set the mob that hit you on fire. Duration (2-5s)depends on your current temperature
-10. When right clicking blaze rod, consume it and gain temperature (10% of the maximum)
+10. When right clicking blaze rod, consume it and gain temperature (5% of the maximum)
 
 ---
 
@@ -90,7 +90,7 @@ ID: ["thorigins:fire_fox/thfluffy2"]
 ### From Base Fox's [[Fluffy](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#fluffy)]:
 Freeze Immunity condition changed, only immune to freezing damage when **either**:
 >1. Temperature is > 100 (1%)
->2. Your fur is not drenched / snowed
+>2. Your fur is not soaked / snowed
 
 Other effects remain unchanged
 
