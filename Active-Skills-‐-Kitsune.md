@@ -58,7 +58,16 @@ ID: ["thorigins:kitsune/thstorage2"]
 **Key**: Primary Skill Key (Default G)
 
 ## Core Effects
+### Tail Storage
 Open up a 9-slots inventory that keeps items upon death
+
+### Item Blessing Ritual
+When the [Item Enhancement Ritual] is activated, blessing an item will
+1. Add 1 Smite level to it (No upper limit)
+2. Add 1 Fortune level to it (At most 5)
+3. Append "Blessed by [Player]" into lore at the bottom
+
+When the item is [Totem of Undying], turn it into a [Kitsune Talisman]
 
 ---
 
@@ -77,7 +86,7 @@ Press [Primary Skill Key] to toggle On/Off, when activated:
 2. Every 12 ticks:
 >1. Consume souls
 >2. Heal all mobs except yourself and undead mobs in 10 blocks radius
->3. Deal 2 magic damage to all undead mobs within 10 blocks
+>3. Deal 3 magic damage to all undead mobs within 10 blocks
 
 ### Vitality Booster
 Press [Primary Skill Key] While crouching to:
@@ -87,8 +96,9 @@ Press [Primary Skill Key] While crouching to:
 >2. Resistance 1 30s
 >3. Speed 1 30s
 >4. Luck 1 30s
-3. Give Wither 1 30s to undead mobs in 5 blocks radius
-4. Bonemeal all blocks in 5 blocks radius (Not available <1.19.4)
+3. Give Wither 1 30s to all undead mobs in 5 blocks radius
+4. Deal 12 magic damage to all undead mobs in 5 block radius
+5. Bonemeal all blocks in 5 blocks radius (Not available <1.19.4)
 
 ### Boop Heal
 Aim at a mob and press [Use] with empty hand to:
@@ -96,9 +106,11 @@ Aim at a mob and press [Use] with empty hand to:
 2. Heal the mob 4 health
 3. Heal yourself 1 health
 4. If the mob is an undead mob:
->Deal 3 damages instead
+>Deal 5 damages instead
 5. If the mob is tamable and it's not angry:
 >33% chance to tame it
+6. If the mob is a Zombie villager: 
+>Convert it back to Villager instantly
 
 ---
 
