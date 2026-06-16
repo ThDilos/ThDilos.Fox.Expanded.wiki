@@ -61,8 +61,17 @@ ID: ["thorigins:ninetails/thstorage2"]
 **Key**: Primary Skill Key (Default G)
 
 ## Core Effects
+### Tails Storage
 Open up a 9-slots inventory that keeps items upon death
 
+### Item Cursing Ritual
+
+When the [Item Enhancement Ritual] is activated, blessing an item will
+1. Add 1 Sharpness level to it (No upper limit)
+2. Add 1 Looting level to it (At most 5)
+3. Append "Cursed by [Player]" into lore at the bottom
+4. Cost (Item Sharpness Level + 1) * 8 Experience Level
+When the item is [Totem of Undying], turn it into a [Ninetails Talisman], costing 20 experience levels
 ---
 
 # Soul Dominion
@@ -77,7 +86,8 @@ Press [Primary Skill Key] to shoot a beam, distance 15 blocks:
 1. Drain 200 soul (Out of Maximum of 1000)
 2. If hit a mob:
 >1. Deal 4 damage (Type: Magic)
->2. Apply [Curse] to the mob:
+>2. Enter [Hunt] Mode immediately
+>3. Apply [Curse] to the mob:
 
 [Curse] Effect:
 1. Apply Unluck 3 and Wither 1 for 10s
