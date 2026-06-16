@@ -10,9 +10,9 @@ And another 1% chance to summon a lightning bolt on the target
 ### Lightning Thorn
 If you are equipping iron armor, or not having armors,\
 when you are hit:
-> 30% chance to deal 2 foxie_zap damage to target
-> 30% chance to deal 1 foxie_zap damage and apply 2.5s slowness 1 to target
-> 8% chance to drop the target's mainhand item
+> 30% chance to deal 2 foxie_zap damage to target\
+> 30% chance to deal 1 foxie_zap damage and apply 2.5s slowness 1 to target\
+> 8% chance to drop the target's mainhand item\
 > Remaining chance that nothing will happen
 
 ### Static Shield
@@ -23,6 +23,8 @@ By remaining crouching:
 ### Recharge
 Whenever you used your Active Skills, or struck by lightning\
 You receive Strength and Speed 1 for 5s
+
+If you are struck by lightning, all active skills' CD is refreshed
 
 ---
 
