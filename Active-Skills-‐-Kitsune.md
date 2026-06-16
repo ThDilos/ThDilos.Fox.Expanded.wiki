@@ -66,8 +66,9 @@ When the [Item Enhancement Ritual] is activated, blessing an item will
 1. Add 1 Smite level to it (No upper limit)
 2. Add 1 Fortune level to it (At most 5)
 3. Append "Blessed by [Player]" into lore at the bottom
+4. Cost (Item Smite Level + 1) * 8 Experience Levels
 
-When the item is [Totem of Undying], turn it into a [Kitsune Talisman]
+When the item is [Totem of Undying], turn it into a [Kitsune Talisman], costing 20 Experience Levels
 
 ---
 
