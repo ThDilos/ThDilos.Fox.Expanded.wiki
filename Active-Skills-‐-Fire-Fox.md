@@ -83,10 +83,10 @@ If the player has chosen a fire power (From Inferno Cannon), and is holding spac
 3. Play entity.generic.explosion sound
 4. Based based on the Fire Power:
 
-IF fire power >0, <=2\
+IF fire power >0, <=2
 >Deal 0.01 damage (explosion.player) to all mobs within 8 block
 
-If fire power >2\
+If fire power >2
 >Create an explosion, with power 5, creating fire at the player's location
 
 ---
