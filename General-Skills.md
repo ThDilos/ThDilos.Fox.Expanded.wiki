@@ -1,56 +1,14 @@
-# These are skills that appear more than once in the Evolution Foxes, for easy reference.
+**These are skills that appear more than once in the Evolution Foxes, for easy reference.**
 
-# Passive Skills
-
----
-
-# Agility++
-
-ID: ["thorigins:thswift2"]
-
-## Core Effects
-An upgrade to the parameters of Basic Fox's [Agility](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#agility)
-1. While Sprinting, movement speed and jump height increased to **170%** and **150%**
-2. Ignore fall damage if your fall distance < **36**
-3. By crouching when falling, reduce the fall damage you took by **60%**
-
-Other effects remain unchanged
+# Active Skills
 
 ---
 
-# Timidity++
-
-ID: ["thorigins:thshy2"]
-
-## Core Effects
-From Basic Fox's [Timidity](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#timidity):\
-No longer fear Wolf and Polar Bear
-
-Other effects remain unchanged
-
----
-
-# Weak++
-
-ID: ["thorigins:thweak2"]
-
-## Core Effects
-From Basic Fox's [Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak):\
-Removed Heavy Armor Restrictions
-
-Other effects remain unchanged
-
----
-
-# Hidden Skills
-
----
-
-# ThTransform
+## ThTransform
 
 ID: ["thorigins:thtransform"]
 
-## Functions:
+### Functions:
 1. Provide Transformation for all foxes evolutions.\
 > Key: LoadToolbarActivator [Default X]\
 > Cooldown: 30s
@@ -68,11 +26,11 @@ You can mannually change the locking state for a player by using /resource comma
 
 ---
 
-# ThKarma
+## ThKarma
 
 ID: ["thorigins:thkarma"]
 
-## Functions:
+### Functions:
 1. Provide the positive and negative karma meters for the unlocking of Kitsune and Ninetails (Both at 200%)
 2. Change the karma based on the player's in-game doings:
 > 1. Every 24000 ticks of surviving -> Karma **Magnitude** + 20%. When under moon, the tick will run at 5 times faster
@@ -89,13 +47,60 @@ ID: ["thorigins:thkarma"]
 4. By holding a [Special Item] on Mainhand and a [Nether Star] on Offhand, and check **Karmic Alignment** (Sneak + [LoadToolbarActivator] (Default X)), to unlock the Karma path if it's locked
 >1. For Kitsune to Ninetails, [Special Item] is [Remain of the Beloved], obtained by killing your own pet
 >2. For Ninetails to Kitsune, [Special Item] is [Gratitude of the Redempted], obtainead by curing a zombie villager
+
 ---
 
-# Loadin_*
+# Passive Skills
+
+---
+
+## Agility++
+
+ID: ["thorigins:thswift2"]
+
+### Core Effects
+An upgrade to the parameters of Basic Fox's [Agility](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#agility)
+1. While Sprinting, movement speed and jump height increased to **170%** and **150%**
+2. Ignore fall damage if your fall distance < **36**
+3. By crouching when falling, reduce the fall damage you took by **60%**
+
+Other effects remain unchanged
+
+---
+
+## Timidity++
+
+ID: ["thorigins:thshy2"]
+
+### Core Effects
+From Basic Fox's [Timidity](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#timidity):\
+No longer fear Wolf and Polar Bear
+
+Other effects remain unchanged
+
+---
+
+## Weak++
+
+ID: ["thorigins:thweak2"]
+
+### Core Effects
+From Basic Fox's [Weak](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#weak):\
+Removed Heavy Armor Restrictions
+
+Other effects remain unchanged
+
+---
+
+# Hidden Skills
+
+---
+
+## Loadin_*
 
 ID: ["thorigins:*_loadin_*"]
 
-## Functions:
+### Functions:
 This skill exists uniquely for all foxes. Each serve the same purpose:
 1. Set the default origin layer to "Element Fox"
 2. Granting the hidden Skills if don't have
