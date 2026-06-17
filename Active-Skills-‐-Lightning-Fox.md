@@ -172,7 +172,7 @@ If hit an entity:
 
 ID: ["thorigins:lightning_fox/thrailgun"]\
 **Key**: Use (Default Right Click) and Attack (Default Left Click)\
-**Cooldown**: 1m\
+**Cooldown**: 30s\
 **Activation**: Hold an iron_nugget, Right Click, and Left Click **EXACTLY between 15-18 ticks** after the right click\
 There will be a blue screen overlay to tell you the proper time to shoot
 
