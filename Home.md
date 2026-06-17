@@ -39,9 +39,9 @@ This Wiki explains all the powers and skills these origins have, in detail.
 >2. [Blizzard](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Active-Skills-%E2%80%90-Ice-Fox#blizzard)
 >3. [Ice Shield](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Active-Skills-%E2%80%90-Ice-Fox#ice-shield)
 * Passive Skills [TODO]
->1. [Aurora]()
->2. [Cold Body]()
->3. [Fluffy*]()
+>1. [Aurora](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Passive-Skills-%E2%80%90-Ice-Fox#aurora)
+>2. [Cold Body](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Passive-Skills-%E2%80%90-Ice-Fox#cold-body)
+>3. [Fluffy*](https://github.com/ThDilos/ThDilos.Fox.Expanded/wiki/Passive-Skills-%E2%80%90-Ice-Fox#fluffy)
 
 ###  Kitsune
 * Active Skills
