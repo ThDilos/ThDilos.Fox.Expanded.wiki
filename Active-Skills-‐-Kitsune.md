@@ -113,6 +113,10 @@ Aim at a mob and press [Use] with empty hand to:
 6. If the mob is a Zombie villager: 
 >Convert it back to Villager instantly
 
+### Causality Alteration
+On inventory, pick up a seed and right click another seed to get a sweet berries.\
+On the same way, sweet berries + glow ink sack / glow dust = glow berries.
+
 ---
 
 # Foxify
