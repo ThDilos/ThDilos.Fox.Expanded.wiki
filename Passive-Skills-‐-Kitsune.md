@@ -12,10 +12,9 @@ ID: ["thorigins:kitsune/thfoxiality2"]
 ### From Base Fox's [[Foxiality](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki/Passive-Skills#foxiality)]:
 1. Night Vision Strength doubled (0.5 -> 1)
 2. No longer anger wolves and polar bears nearby
-3. Take 125% Damage from a Netherite Sword
-4. Deal 25% Less Damage to All non-Undead Entities
-5. Deal 50% More Damage to All Undead Entities
-6. When receiving these effects, amplitude + 1:
+3. Deal 25% Less Damage to All non-Undead Entities
+4. Deal 50% More Damage to All Undead Entities
+5. When receiving these effects, amplitude + 1:
 >1. Regeneration
 >2. Luck
 >3. Hero of the Village
@@ -23,9 +22,9 @@ ID: ["thorigins:kitsune/thfoxiality2"]
 >5. Health Boost
 >6. Wither
 >7. Poison
-7. Immune to Darkness and Unluck Effects
-8. Receive 25% More damage from Undead Entities
-9. Take 125% Damage from Netherite Sword. And Receive Knockback, 3s of Nausea I, Weakness 3, Slowness 5
+6. Immune to Darkness and Unluck Effects
+7. Receive 25% More damage from Undead Entities
+8. Take 125% Damage from Netherite Sword. And Receive Knockback, 3s of Nausea I, Weakness 3, Slowness 5
 
 Other effects remain unchanged
 
