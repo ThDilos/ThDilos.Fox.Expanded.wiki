@@ -16,6 +16,7 @@ ID: ["thorigins:ninetails/thfoxiality3"]
 4. Classified as Undead Entity (Smite / Reversed Healing etc.)
 5. Take 25% Less damage from Undead Entities
 6. Take 200% Damage and receive knockback / Negative Effects when hit by a Smite V Wooden Sword
+7. Received Experience +50%
 
 Other effects are unchanged
 
