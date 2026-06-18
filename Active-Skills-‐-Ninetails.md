@@ -22,8 +22,8 @@ In comparison with the [Active Skill [Pounce]](https://github.com/ThDilos/Realis
 1. Entity reach added (From 1.15 to 1.30)
 2. Food consumption reduces to 20% of the originals
 3. Cooldown reduced (1.5s -> 1.0s)
-4. Pounce damage bonus increased (Base 0.5 -> 0.6)
-5. Magnetoreception-Enhanced Pounce Damage Bonus Increased (Base *2)
+4. Pounce damage bonus increased (Base 0.25 -> 0.3)
+5. Magnetoreception-Enhanced Pounce Damage Bonus Increased (Base 0.15625 -> 0.1875)
 6. Killing Streak effect will reset main pounce instead of second pounce
 
 Other effects are unchanged
