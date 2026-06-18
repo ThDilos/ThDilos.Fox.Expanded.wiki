@@ -105,23 +105,24 @@ Press [Primary Skill Key] while crouching to:
 >3. Resistance 1 for 30s
 >4. Haste 1 for 30s
 >5. Luck 1 for 30s
+3. Mobs in 30 blocks get 30s Darkness and FEAR effects for 10s
 
 ### Soul Stealing
 Aim at a mob within 2 blocks and press [Use] with empty hand, while crouching and not moving to:
-1. Gain 100 souls
+1. Gain 300 souls
 2. Deal 4 damage (Type: Magic) to the mob
-3. Apply Effect: Wither 1 for 5s
+3. Apply Effect: Wither 1,Blindness 1, Nausea 1 for 30s
 
 ### Soul Fracking
 Hold Empty Bottles, hold [Use]:
 1. Convert the empty bottle into experience bottle
-2. Consume 50 souls
+2. Consume 100 souls
 
 ### All of these 3 active skills share the same CD of 5s
 
 ## Extra Mechanics
 ### Soul Collector
-1. Every mob killed will grant you 50 souls
+1. Every mob killed will grant you 500 souls
 2. When it is not raining, and you are exposed to sky, naturally regenerate 1 soul every 20 ticks
 
 ---
