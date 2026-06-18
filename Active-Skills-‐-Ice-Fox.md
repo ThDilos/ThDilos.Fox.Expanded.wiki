@@ -114,6 +114,7 @@ Ice Shield can be maximum 5 layers
 ### Shield Burst
 **Stage 1**: Sense Shield Bearers
 > Double press and hold [Sneak] to enter a sensing mode, which highlights entities in 50 blocks that have Ice Shields
+
 **Stage 2**: Detonation
 > Press [Pick Item] to detonate all shields highlighted
 
