@@ -9,7 +9,7 @@ ID: ["thorigins:fire_fox/thfire_aspect"]
 4. Movement Speed in Lava is increased to 200%
 5. See better under lava
 6. Lava will constantly give you regeneration 1 for 10s
-7. When on fire, or on magma_block, movement speed increase by 0.05%
+7. When on fire, or on magma_block, movement speed increase by 5%
 8. Hitting mob with empty hand will set them on fire for 3s
 9. When melee hit, set the mob that hit you on fire. Duration (2-5s)depends on your current temperature
 10. When right clicking blaze rod, consume it and gain temperature (5% of the maximum)
