@@ -25,6 +25,7 @@ ID: ["thorigins:kitsune/thfoxiality2"]
 6. Immune to Darkness and Unluck Effects
 7. Receive 25% More damage from Undead Entities
 8. Take 125% Damage from Netherite Sword. And Receive Knockback, 3s of Nausea I, Weakness 3, Slowness 5
+9. Experience gained increases by 50% 
 
 Other effects remain unchanged
 
