@@ -13,8 +13,8 @@ When `FREEZENESS` reaches 0, FREEZE Effect is revoked
 
 FREEZE Effects:
 1. Constantly Minecraft Vanilla Freeze (Same as being in Powdered Snow) => (`TicksFrozen` starts going up)
-2. Entity Movement Speed reduces by `FREEZENESS * (0.9925)` [w.r.t `FREEZENESS` from 0 to 100: Movement speed is reduced to `100% -> 25%`]
-3. Entity Damage Dealt reduces by `FREEZENESS * (0.995)` [Damage dealt is reduced to `100% -> 50%`]
+2. Entity Movement Speed reduces by `FREEZENESS * (0.0075)` [w.r.t `FREEZENESS` from 0 to 100: Movement speed is reduced to `100% -> 25%`]
+3. Entity Damage Dealt reduces by `FREEZENESS * (0.005)` [Damage dealt is reduced to `100% -> 50%`]
 4. Entity Damage Taken increases by `FREEZENESS * (0.005)` [Damage received is increased to `100% -> 150%`]
 5. If `TicksFrozen` == 140 (Max value), model turns blue-ish and **natural regeneration is disabled**
 6. If `FREEZENESS` > 50, model starts shaking
