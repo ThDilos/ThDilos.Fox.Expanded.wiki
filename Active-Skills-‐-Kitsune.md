@@ -70,6 +70,10 @@ When the [Item Enhancement Ritual] is activated, blessing an item will
 
 When the item is [Totem of Undying], turn it into a [Kitsune Talisman], costing 20 Experience Levels
 
+To change the upper limit of Smite Level, use\
+`/scoreboard player set [Player] thorigins.enchant_lvl_upper_limit [Value]`\
+E.g. set it to 3, will prevent Smite level to being enhanced to 4
+
 ---
 
 # Spiritual Grace
