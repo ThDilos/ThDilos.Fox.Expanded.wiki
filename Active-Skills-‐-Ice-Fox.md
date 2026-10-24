@@ -80,7 +80,8 @@ Release [Secondary Skill Key] will reduce the bar and eventually exit the mode
 
 Effects of Blizzard, every 0.2 second:
 1. Exhaust you for 0.5 point
-2. To all entities you **can see** in 15 blocks:
+2. Put out all fire in 7.5 blocks
+3. To all entities you **can see** in 15 blocks:
 >1. Apply FREEZE / Increase FREEZEness by 25%
 >2. Apply `Darkness 1` for 10s
 >3. Slightly push back
