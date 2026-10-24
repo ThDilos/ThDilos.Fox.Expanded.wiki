@@ -72,6 +72,12 @@ When the [Item Enhancement Ritual] is activated, blessing an item will
 3. Append "Cursed by [Player]" into lore at the bottom
 4. Cost (Item Sharpness Level + 1) * 8 Experience Level
 When the item is [Totem of Undying], turn it into a [Ninetails Talisman], costing 20 experience levels
+
+
+To change the upper limit of Sharpness Level, use\
+`/scoreboard player set [Player] thorigins.enchant_lvl_upper_limit [Value]`\
+E.g. set it to 3, will prevent Sharpness level to being enhanced to 4
+
 ---
 
 # Soul Dominion
