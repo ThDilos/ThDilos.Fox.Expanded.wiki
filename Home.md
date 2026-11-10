@@ -1,6 +1,8 @@
 # The Evolved Fox Origins Power Wiki
 This Wiki explains all the powers and skills these origins have, in detail.
 
+For Base Fox, check [here](https://github.com/ThDilos/ThDilos.Fox.Origin/wiki)
+
 ---
 
 ## Index
